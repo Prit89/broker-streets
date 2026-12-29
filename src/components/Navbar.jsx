@@ -1,77 +1,78 @@
 
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import logo from "../assets/transparent-logo-1.png";
 
 function Navbar() {
-  const [dropdown, setDropdown] = useState(false);
-  const [mobileMenu, setMobileMenu] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
 
-  const closeMenu = () => {
-    setDropdown(false);
-    setMobileMenu(false);
+  const closeMenus = () => {
+    setMenuOpen(false);
+    setDropdownOpen(false);
   };
 
   return (
-    <nav className="navbar">
-      <Link to="/" className="logo" onClick={closeMenu}>
-        BROKER<span>STREETS</span>
+    <header className="navbar">
+      <Link to="/" className="brand" onClick={closeMenus}>
+        <img src={logo} alt="Broker Streets" />
       </Link>
 
       <button
-        className="mobile-toggle"
-        onClick={() => setMobileMenu(!mobileMenu)}
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
         aria-label="Toggle navigation"
       >
-        {mobileMenu ? <X /> : <Menu />}
+        ☰
       </button>
 
-      <div className={`nav-links ${mobileMenu ? 'active' : ''}`}>
-        <Link to="/" onClick={closeMenu}>Home</Link>
-        <Link to="/features" onClick={closeMenu}>Features</Link>
-        <Link to="/pricing" onClick={closeMenu}>Pricing</Link>
-        <Link to="/about" onClick={closeMenu}>About Us</Link>
-        <Link to="/contact" onClick={closeMenu}>Contact Us</Link>
+      <nav className={menuOpen ? "nav-links active" : "nav-links"}>
+        <Link to="/" onClick={closeMenus}>Home</Link>
+        <Link to="/features" onClick={closeMenus}>Features</Link>
+        <Link to="/pricing" onClick={closeMenus}>Pricing</Link>
+        <Link to="/about" onClick={closeMenus}>About Us</Link>
+        <Link to="/contact" onClick={closeMenus}>Contact</Link>
 
+        {/* Dropdown menu */}
         <div className="dropdown">
           <button
-            className="dropdown-toggle"
-            onClick={() => setDropdown(!dropdown)}
-            aria-expanded={dropdown}
+            className="dropdown-btn"
+            onClick={() => setDropdownOpen(!dropdownOpen)}
+            aria-expanded={dropdownOpen}
           >
-            Explore <ChevronDown size={16} />
+            More <span>{dropdownOpen ? "⌃" : "⌄"}</span>
           </button>
 
-          {dropdown && (
+          {dropdownOpen && (
             <div className="dropdown-menu">
-              <Link to="/features#how-it-works" onClick={closeMenu}>
+              <Link to="/how-it-works" onClick={closeMenus}>
                 How It Works
               </Link>
-              <Link to="/features#faq" onClick={closeMenu}>
-                FAQ
-              </Link>
-              <Link to="/about#industries" onClick={closeMenu}>
+
+              <Link to="/industries" onClick={closeMenus}>
                 Industries We Serve
               </Link>
-              <Link to="/features#security" onClick={closeMenu}>
+
+              <Link to="/security" onClick={closeMenus}>
                 Security & Data Protection
               </Link>
-              <Link to="/pricing#custom-solution" onClick={closeMenu}>
-                Request a Custom Solution
+
+              <Link to="/faq" onClick={closeMenus}>
+                FAQ
+              </Link>
+
+              <Link to="/custom-solution" onClick={closeMenus}>
+                Custom Solutions
               </Link>
             </div>
           )}
         </div>
 
-        <Link
-          to="/book-demo"
-          className="demo-button"
-          onClick={closeMenu}
-        >
-          Book a Demo
+        <Link to="/demo" className="nav-cta" onClick={closeMenus}>
+          Book a Demo ↗
         </Link>
-      </div>
-    </nav>
+      </nav>
+    </header>
   );
 }
 
