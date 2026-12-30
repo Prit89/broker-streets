@@ -1,0 +1,112 @@
+
+.bs-intro {
+  padding: 110px 9%;
+  background: #f7f9fc;
+}
+
+.bs-intro-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.bs-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.75fr;
+  gap: 90px;
+  align-items: start;
+}
+
+.bs-intro-grid h2 {
+  margin: 0;
+  font-size: clamp(40px, 4.5vw, 60px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+}
+
+.bs-intro-grid h2 span,
+.bs-section-top h2 span {
+  color: #1d5ca9;
+}
+
+.bs-intro-grid > div p {
+  color: #68778a;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.bs-intro-grid > div .bs-intro-highlight {
+  color: #1d5ca9;
+  font-weight: 600;
+}
+
+.bs-text-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #1d5ca9;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.bs-problem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 75px;
+}
+
+.bs-problem-card {
+  padding: 28px;
+  background: white;
+  border: 1px solid #e5ebf2;
+  border-radius: 6px;
+  transition: all 0.35s ease;
+}
+
+.bs-problem-card:hover {
+  transform: translateY(-7px);
+  border-color: #9bbce1;
+  box-shadow: 0 15px 35px rgba(30, 60, 100, 0.07);
+}
+
+.bs-problem-card > span {
+  color: #1d5ca9;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.bs-problem-card h3 {
+  margin: 23px 0 12px;
+  font-size: 18px;
+}
+
+.bs-problem-card p {
+  margin: 0;
+  color: #788697;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .bs-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .bs-problem-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .bs-intro {
+    padding: 75px 22px;
+  }
+
+  .bs-problem-grid {
+    grid-template-columns: 1fr;
+    margin-top: 45px;
+  }
+}

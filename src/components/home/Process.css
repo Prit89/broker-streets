@@ -1,0 +1,264 @@
+
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.bs-process {
+  width: 100%;
+  padding: 110px 9%;
+  background: #f5f8fc;
+  color: #172b45;
+
+  opacity: 1;
+  visibility: visible;
+
+  animation: processFadeIn 0.8s ease both;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.bs-process-heading {
+  text-align: center;
+}
+
+.bs-process-heading h2 {
+  margin: 22px 0 15px;
+  color: #172b45;
+  font-size: clamp(38px, 4vw, 53px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+}
+
+.bs-process-heading h2 span {
+  color: #1d5ca9;
+}
+
+.bs-process-heading > p {
+  margin-top: 15px;
+  color: #778596;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PROCESS GRID
+========================================= */
+
+.bs-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 70px;
+}
+
+/* =========================================
+   PROCESS CARDS
+========================================= */
+
+.bs-process-card {
+  position: relative;
+
+  padding: 35px 30px;
+  min-height: 230px;
+
+  background: #ffffff;
+  border: 1px solid #e5ebf2;
+  border-radius: 7px;
+
+  opacity: 1;
+  visibility: visible;
+
+  animation: processCardFadeIn 0.7s ease both;
+  animation-delay: var(--process-delay, 0ms);
+
+  transition:
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.bs-process-card:hover {
+  border-color: #9bbce1;
+  transform: translateY(-7px);
+
+  box-shadow: 0 15px 35px rgba(29, 92, 169, 0.08);
+}
+
+/* =========================================
+   STEP NUMBER
+========================================= */
+
+.bs-process-number {
+  display: inline-block;
+
+  color: #1d5ca9;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   DECORATIVE LINE
+========================================= */
+
+.bs-process-line {
+  width: 45px;
+  height: 2px;
+
+  margin: 24px 0;
+
+  background: #1d5ca9;
+
+  transition: width 0.35s ease;
+}
+
+.bs-process-card:hover .bs-process-line {
+  width: 85px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.bs-process-card h3 {
+  margin: 0 0 12px;
+
+  color: #172b45;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.bs-process-card p {
+  margin: 0;
+
+  color: #778596;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   ACTION BUTTON
+========================================= */
+
+.bs-process-action {
+  margin-top: 45px;
+  text-align: center;
+}
+
+.bs-process-action .bs-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.bs-process-action .bs-btn-secondary:hover {
+  transform: translateY(-3px);
+}
+
+.bs-process-action .bs-btn-secondary span {
+  transition: transform 0.3s ease;
+}
+
+.bs-process-action .bs-btn-secondary:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes processFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes processCardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .bs-process {
+    padding: 90px 5%;
+  }
+
+  .bs-process-grid {
+    gap: 15px;
+  }
+
+  .bs-process-card {
+    padding: 25px 20px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+  .bs-process {
+    padding: 75px 22px;
+  }
+
+  .bs-process-heading h2 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+  }
+
+  .bs-process-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 45px;
+  }
+
+  .bs-process-card {
+    min-height: 200px;
+    padding: 28px;
+  }
+
+  .bs-process-action {
+    margin-top: 35px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .bs-process,
+  .bs-process-card {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .bs-process-card {
+    transition: none;
+  }
+}

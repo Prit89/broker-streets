@@ -1,0 +1,104 @@
+
+.bs-diamond-background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bs-floating-diamond {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgba(29, 92, 169, 0.25);
+  transform: rotate(45deg);
+  animation: bsDiamondFloat 7s ease-in-out infinite;
+}
+
+.diamond-one {
+  top: 15%;
+  left: 5%;
+}
+
+.diamond-two {
+  top: 70%;
+  left: 45%;
+  animation-delay: 1s;
+}
+
+.diamond-three {
+  top: 25%;
+  right: 5%;
+  width: 25px;
+  height: 25px;
+  animation-delay: 2s;
+}
+
+.diamond-four {
+  bottom: 12%;
+  left: 15%;
+  animation-delay: 3s;
+}
+
+.diamond-five {
+  top: 50%;
+  right: 48%;
+  width: 12px;
+  height: 12px;
+  animation-delay: 1.5s;
+}
+
+.diamond-six {
+  bottom: 20%;
+  right: 8%;
+  animation-delay: 2.5s;
+}
+
+.bs-diamond-sparkle {
+  position: absolute;
+  color: rgba(29, 92, 169, 0.3);
+  animation: bsSparkle 3s ease-in-out infinite;
+}
+
+.sparkle-one {
+  top: 20%;
+  left: 35%;
+}
+
+.sparkle-two {
+  top: 60%;
+  right: 10%;
+  animation-delay: 1s;
+}
+
+.sparkle-three {
+  bottom: 15%;
+  left: 55%;
+  animation-delay: 2s;
+}
+
+.sparkle-four {
+  top: 10%;
+  right: 35%;
+  animation-delay: 1.5s;
+}
+
+@keyframes bsDiamondFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(45deg);
+  }
+  50% {
+    transform: translateY(-25px) rotate(65deg);
+  }
+}
+
+@keyframes bsSparkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
