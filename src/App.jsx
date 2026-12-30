@@ -9,7 +9,10 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import HowItWorks from "./pages/HowItWorks";
 import Industries from "./pages/Industries";
-
+import BookDemo from "./pages/BookDemo/BookDemo";
+import Security from "./pages/Security/Security";
+import FAQ from "./pages/FAQ/FAQ";
+import CustomSolutions from "./pages/CustomSolutions/CustomSolutions";
 function App() {
   return (
     <>
@@ -23,6 +26,11 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/how-it-works" element={<HowItWorks />} />
         <Route path="/industries" element={<Industries />} />
+        <Route path="/security" element={<Security />} />
+        <Route path="/faq" element={<FAQ />} />
+        <Route path="/custom-solutions" element={<CustomSolutions />} />  
+        {/* Book Demo Page */}
+        <Route path="/demo" element={<BookDemo />} />
       </Routes>
     </>
   );

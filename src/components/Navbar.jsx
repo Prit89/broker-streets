@@ -89,7 +89,7 @@ function Navbar() {
                 FAQ
               </NavLink>
 
-              <NavLink to="/custom-solution" className={navClass} onClick={closeMenus}>
+              <NavLink to="/custom-solutions" className={navClass} onClick={closeMenus}>
                 Custom Solutions
               </NavLink>
             </div>
