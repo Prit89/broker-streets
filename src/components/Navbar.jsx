@@ -1,7 +1,8 @@
 
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import logo from "../assets/transparent-logo-1.png";
+import "./Navbar.css";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -12,66 +13,93 @@ function Navbar() {
     setDropdownOpen(false);
   };
 
+  const navClass = ({ isActive }) =>
+    isActive ? "nav-item active" : "nav-item";
+
   return (
     <header className="navbar">
-      <Link to="/" className="brand" onClick={closeMenus}>
+      {/* LOGO */}
+      <NavLink to="/" className="brand" onClick={closeMenus}>
         <img src={logo} alt="Broker Streets" />
-      </Link>
+      </NavLink>
 
+      {/* MOBILE MENU BUTTON */}
       <button
-        className="menu-toggle"
-        onClick={() => setMenuOpen(!menuOpen)}
+        className={`menu-toggle ${menuOpen ? "open" : ""}`}
+        onClick={() => {
+          setMenuOpen(!menuOpen);
+          setDropdownOpen(false);
+        }}
         aria-label="Toggle navigation"
+        aria-expanded={menuOpen}
       >
-        ☰
+        {menuOpen ? "✕" : "☰"}
       </button>
 
-      <nav className={menuOpen ? "nav-links active" : "nav-links"}>
-        <Link to="/" onClick={closeMenus}>Home</Link>
-        <Link to="/features" onClick={closeMenus}>Features</Link>
-        <Link to="/pricing" onClick={closeMenus}>Pricing</Link>
-        <Link to="/about" onClick={closeMenus}>About Us</Link>
-        <Link to="/contact" onClick={closeMenus}>Contact</Link>
-        
+      {/* NAVIGATION */}
+      <nav className={`nav-links ${menuOpen ? "show" : ""}`}>
+        <NavLink to="/" end className={navClass} onClick={closeMenus}>
+          Home
+        </NavLink>
 
-        {/* Dropdown menu */}
-        <div className="dropdown">
+        <NavLink to="/features" className={navClass} onClick={closeMenus}>
+          Features
+        </NavLink>
+
+        <NavLink to="/pricing" className={navClass} onClick={closeMenus}>
+          Pricing
+        </NavLink>
+
+        <NavLink to="/about" className={navClass} onClick={closeMenus}>
+          About Us
+        </NavLink>
+
+        <NavLink to="/contact" className={navClass} onClick={closeMenus}>
+          Contact
+        </NavLink>
+
+        {/* MORE DROPDOWN */}
+        <div className={`dropdown ${dropdownOpen ? "dropdown-open" : ""}`}>
           <button
             className="dropdown-btn"
             onClick={() => setDropdownOpen(!dropdownOpen)}
             aria-expanded={dropdownOpen}
           >
-            More <span>{dropdownOpen ? "⌃" : "⌄"}</span>
+            More
+            <span className="dropdown-arrow">
+              {dropdownOpen ? "⌃" : "⌄"}
+            </span>
           </button>
 
           {dropdownOpen && (
             <div className="dropdown-menu">
-              <Link to="/how-it-works" onClick={closeMenus}>
+              <NavLink to="/how-it-works" className={navClass} onClick={closeMenus}>
                 How It Works
-              </Link>
+              </NavLink>
 
-              <Link to="/industries" onClick={closeMenus}>
+              <NavLink to="/industries" className={navClass} onClick={closeMenus}>
                 Industries We Serve
-              </Link>
+              </NavLink>
 
-              <Link to="/security" onClick={closeMenus}>
+              <NavLink to="/security" className={navClass} onClick={closeMenus}>
                 Security & Data Protection
-              </Link>
+              </NavLink>
 
-              <Link to="/faq" onClick={closeMenus}>
+              <NavLink to="/faq" className={navClass} onClick={closeMenus}>
                 FAQ
-              </Link>
+              </NavLink>
 
-              <Link to="/custom-solution" onClick={closeMenus}>
+              <NavLink to="/custom-solution" className={navClass} onClick={closeMenus}>
                 Custom Solutions
-              </Link>
+              </NavLink>
             </div>
           )}
         </div>
 
-        <Link to="/demo" className="nav-cta" onClick={closeMenus}>
-          Book a Demo ↗
-        </Link>
+        {/* DEMO BUTTON */}
+        <NavLink to="/demo" className="nav-cta" onClick={closeMenus}>
+          Book a Demo <span>↗</span>
+        </NavLink>
       </nav>
     </header>
   );

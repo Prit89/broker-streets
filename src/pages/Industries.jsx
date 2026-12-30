@@ -144,10 +144,7 @@ function Industries() {
           </div>
         </div>
 
-        <div className="industries-hero-bottom">
-          <span>01 — OUR INDUSTRIES</span>
-          <span>FINANCIAL MANAGEMENT FOR DIAMOND BUSINESSES</span>
-        </div>
+        
       </section>
 
       {/* INTRODUCTION */}

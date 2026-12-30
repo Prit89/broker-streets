@@ -539,29 +539,18 @@
 .bs-chart-column {
   flex: 1;
   min-width: 3px;
-  height: 0;
+  height: var(--bar-height);
   border-radius: 3px 3px 0 0;
   background: linear-gradient(
     to top,
     #1d5ca9,
     #76a6dc
   );
-  animation: bs-chart-grow 1s ease-out forwards;
-  animation-delay: var(--bar-delay);
   transition: filter .3s ease;
 }
 
 .bs-chart-column:hover {
   filter: brightness(1.2);
-}
-
-@keyframes bs-chart-grow {
-  from {
-    height: 0;
-  }
-  to {
-    height: var(--bar-height);
-  }
 }
 
 .bs-chart-months {
@@ -681,10 +670,6 @@
   }
 }
 
-/* =========================================
-   INDUSTRY STRIP
-========================================= */
-
 /* INDUSTRY STRIP */
 
 .bs-industry-strip {
@@ -787,9 +772,7 @@
   }
 }
 
-/* =========================================
-   INTRODUCTION
-========================================= */
+/* INTRODUCTION */
 
 .bs-intro {
   padding: 110px 10%;
@@ -892,9 +875,7 @@
   font-size: 12px;
 }
 
-/* =========================================
-   MODULES
-========================================= */
+/*MODULES*/
 
 .bs-modules {
   padding: 110px 8%;
