@@ -1,357 +1,616 @@
 
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
+import "./Home.css";
 
-function Home() {
-  const features = [
-    {
-      number: "01",
-      title: "Financial Management",
-      description:
-        "Keep your business finances organized with a centralized financial management system.",
-      icon: "↗",
-    },
-    {
-      number: "02",
-      title: "Transaction Tracking",
-      description:
-        "Maintain clear records of business transactions and monitor financial activities.",
-      icon: "⇄",
-    },
-    {
-      number: "03",
-      title: "Client Management",
-      description:
-        "Manage client details, business relationships and important contact information.",
-      icon: "◎",
-    },
-    {
-      number: "04",
-      title: "Reports & Insights",
-      description:
-        "Understand your business activities through organized financial information.",
-      icon: "▤",
-    },
-  ];
+const modules = [
+  {
+    number: "01",
+    icon: "◇",
+    title: "Deals Management",
+    description:
+      "Organize diamond deals, track transactions and maintain a clear record of every business agreement.",
+    items: ["Deal records", "Transaction details", "Deal tracking"],
+  },
+  {
+    number: "02",
+    icon: "◎",
+    title: "Dealer Management",
+    description:
+      "Keep dealer information, business relationships and contact details organized in one place.",
+    items: ["Dealer directory", "Contact information", "Business records"],
+  },
+  {
+    number: "03",
+    icon: "⇄",
+    title: "Payments Management",
+    description:
+      "Monitor payment records, outstanding amounts and payment activities across your business.",
+    items: ["Payment records", "Payment status", "Outstanding balances"],
+  },
+  {
+    number: "04",
+    icon: "▤",
+    title: "Daily Finance",
+    description:
+      "Maintain organized financial records and keep track of everyday business transactions.",
+    items: ["Daily entries", "Financial records", "Expense tracking"],
+  },
+  {
+    number: "05",
+    icon: "⌁",
+    title: "Analytics & Reports",
+    description:
+      "Understand business performance through organized financial information and reports.",
+    items: ["Financial overview", "Business reports", "Activity insights"],
+  },
+];
 
-  const steps = [
-    {
-      number: "01",
-      title: "Connect",
-      description:
-        "Bring your business information and financial records together.",
-    },
-    {
-      number: "02",
-      title: "Manage",
-      description:
-        "Organize transactions, payments and client information.",
-    },
-    {
-      number: "03",
-      title: "Monitor",
-      description:
-        "Review your business activities and stay informed.",
-    },
-  ];
+const benefits = [
+  "One centralized business workspace",
+  "Organized deal and payment records",
+  "Better visibility into transactions",
+  "Simplified dealer management",
+  "Convenient financial monitoring",
+  "More structured business operations",
+];
 
-  const benefits = [
-    "Centralized business information",
-    "Organized financial records",
-    "Simplified transaction management",
-    "Better visibility into business activities",
-    "Convenient access to important information",
-    "Streamlined business operations",
+const chartBars = [
+  42, 65, 48, 78, 55, 88,
+  68, 95, 72, 85, 62, 100,
+];
+
+function FloatingDiamonds() {
+  return (
+    <div className="bs-diamond-background" aria-hidden="true">
+      <span className="bs-floating-diamond diamond-one" />
+      <span className="bs-floating-diamond diamond-two" />
+      <span className="bs-floating-diamond diamond-three" />
+      <span className="bs-floating-diamond diamond-four" />
+      <span className="bs-floating-diamond diamond-five" />
+      <span className="bs-floating-diamond diamond-six" />
+
+      <span className="bs-diamond-sparkle sparkle-one">✦</span>
+      <span className="bs-diamond-sparkle sparkle-two">✧</span>
+      <span className="bs-diamond-sparkle sparkle-three">✦</span>
+      <span className="bs-diamond-sparkle sparkle-four">✧</span>
+    </div>
+  );
+}
+
+function DashboardPreview() {
+  const platformModules = [
+    "Deals",
+    "Dealers",
+    "Payments",
+    "Daily Finance",
+    "Analytics",
   ];
 
   return (
-    <main>
+    <div className="bs-hero-visual">
+      <div className="bs-dashboard-window">
+
+        <div className="bs-dashboard-topbar">
+          <div className="bs-window-dots">
+            <i />
+            <i />
+            <i />
+          </div>
+
+          <span>BUSINESS OVERVIEW</span>
+
+          <span className="bs-dashboard-live">
+            <i /> Dashboard
+          </span>
+        </div>
+
+        <div className="bs-dashboard-body">
+
+          <div className="bs-dashboard-heading">
+            <div>
+              <span>OVERVIEW</span>
+              <h3>Welcome to your workspace</h3>
+              <p>Manage your business activities in one place.</p>
+            </div>
+
+            <span className="bs-dashboard-avatar">BS</span>
+          </div>
+
+          <div className="bs-dashboard-stat-grid">
+            {[
+              ["Total Deals", "--", "Deal records"],
+              ["Dealers", "--", "Business contacts"],
+              ["Payments", "--", "Payment records"],
+            ].map(([title, value, description]) => (
+              <div className="bs-dashboard-stat" key={title}>
+                <span>{title}</span>
+                <strong>{value}</strong>
+                <small>{description}</small>
+              </div>
+            ))}
+          </div>
+
+          <div className="bs-dashboard-lower">
+
+            <div className="bs-dashboard-chart">
+              <div className="bs-chart-heading">
+                <div>
+                  <strong>Financial Overview</strong>
+                  <small>Business activity overview</small>
+                </div>
+                <span>Overview</span>
+              </div>
+
+              <div className="bs-chart-area">
+                {chartBars.map((height, index) => (
+                  <div
+                    key={index}
+                    className="bs-chart-column"
+                    style={{
+                      "--bar-height": `${height}%`,
+                      "--bar-delay": `${index * 80}ms`,
+                    }}
+                  />
+                ))}
+              </div>
+
+              <div className="bs-chart-months">
+                {["Jan", "Mar", "May", "Jul", "Sep", "Dec"].map(
+                  (month) => <span key={month}>{month}</span>
+                )}
+              </div>
+            </div>
+
+            <div className="bs-dashboard-activity">
+              <strong>Platform Modules</strong>
+
+              {platformModules.map((item, index) => (
+                <div className="bs-activity-row" key={item}>
+                  <span className="bs-activity-dot" />
+                  <span>{item}</span>
+                  <span>→</span>
+                </div>
+              ))}
+            </div>
+
+          </div>
+
+          <div className="bs-dashboard-bottom">
+            <span>◇</span>
+            Your business information, organized.
+          </div>
+
+        </div>
+      </div>
+
+      <div className="bs-hero-decoration bs-decoration-one" />
+      <div className="bs-hero-decoration bs-decoration-two" />
+
+      <div className="bs-floating-label">
+        <span>◇</span>
+        One Connected Workspace
+      </div>
+    </div>
+  );
+}
+
+function Home() {
+  useEffect(() => {
+    const elements = document.querySelectorAll(
+      ".bs-reveal, .bs-module-card, .bs-process-card, .bs-benefit-item"
+    );
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("bs-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -35px 0px",
+      }
+    );
+
+    elements.forEach((element) => observer.observe(element));
+
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <main className="bs-home">
+
+      <FloatingDiamonds />
 
       {/* HERO SECTION */}
 
-      <section className="hero-section">
+      <section className="bs-hero">
 
-        <div className="hero-content">
+        <div className="bs-hero-content bs-hero-enter">
 
-          <span className="eyebrow">
+          <span className="bs-eyebrow bs-hero-eyebrow">
+            <span className="bs-eyebrow-dot" />
             FINANCIAL MANAGEMENT FOR DIAMOND BUSINESSES
           </span>
 
           <h1>
-            Bringing Clarity to
+            Your Diamond
             <br />
-            <span>Diamond Business</span>
+            Business. <span>Better</span>
             <br />
-            Management.
+            <span>Connected.</span>
           </h1>
 
           <p>
-            A smarter way to organize financial records,
-            manage transactions and simplify business
-            operations in the diamond industry.
+            Manage deals, dealers, payments and business
+            finances through one centralized platform.
+            Bring greater organization and clarity to
+            your diamond business.
           </p>
 
-          <div className="hero-actions">
-            <Link to="/demo" className="button-primary">
-              Book a Demo ↗
+          <div className="bs-hero-actions">
+            <Link to="/demo" className="bs-btn-primary">
+              Book a Demo <span>↗</span>
             </Link>
 
-            <Link to="/how-it-works" className="button-outline">
-              Discover the Platform →
+            <Link to="/features" className="bs-btn-secondary">
+              Explore Platform <span>→</span>
             </Link>
           </div>
 
-          <div className="hero-note">
-            <span>Built for diamond businesses</span>
-            <span className="note-divider">•</span>
-            <span>Designed for better management</span>
+          <div className="bs-hero-trust">
+            <span>◆ Built for diamond businesses</span>
+            <span>◆ Designed for better management</span>
           </div>
 
         </div>
 
-        <div className="hero-visual">
-
-          <div className="hero-visual-label">
-            <span className="visual-dot"></span>
-            BUSINESS MANAGEMENT OVERVIEW
-          </div>
-
-          <div className="visual-main-card">
-
-            <div className="visual-card-header">
-              <div>
-                <span className="visual-small-label">
-                  YOUR BUSINESS
-                </span>
-                <h3>Management Overview</h3>
-              </div>
-
-              <span className="visual-icon">✦</span>
-            </div>
-
-            <div className="visual-divider"></div>
-
-            <div className="visual-info-grid">
-
-              <div className="visual-info-card">
-                <span>Transactions</span>
-                <strong>Records</strong>
-                <small>Organized business activity</small>
-              </div>
-
-              <div className="visual-info-card">
-                <span>Financials</span>
-                <strong>Overview</strong>
-                <small>Centralized information</small>
-              </div>
-
-              <div className="visual-info-card">
-                <span>Clients</span>
-                <strong>Directory</strong>
-                <small>Business relationships</small>
-              </div>
-
-              <div className="visual-info-card">
-                <span>Reports</span>
-                <strong>Insights</strong>
-                <small>Business information</small>
-              </div>
-
-            </div>
-
-            <div className="visual-bottom">
-              <div className="visual-bottom-icon">◇</div>
-              <div>
-                <strong>Everything in one place.</strong>
-                <p>Manage your business with greater clarity.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div className="visual-decoration visual-decoration-one"></div>
-          <div className="visual-decoration visual-decoration-two"></div>
-
-        </div>
+        <DashboardPreview />
 
       </section>
 
+      {/* INDUSTRY STRIP */}
+
+    <section className="bs-industry-strip">
+  <div className="bs-industry-heading">
+    <span className="bs-industry-line"></span>
+    <span>BUILT FOR THE DIAMOND INDUSTRY</span>
+    <span className="bs-industry-line"></span>
+  </div>
+
+  <div className="bs-industry-marquee">
+    <div className="bs-industry-track">
+      {[1, 2].map((group) => (
+        <div className="bs-industry-group" key={group}>
+          <span className="bs-industry-item">◇ Diamond Traders</span>
+          <span className="bs-industry-separator"></span>
+
+          <span className="bs-industry-item">◇ Diamond Brokers</span>
+          <span className="bs-industry-separator"></span>
+
+          <span className="bs-industry-item">◇ Diamond Retailers</span>
+          <span className="bs-industry-separator"></span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* INTRODUCTION */}
 
-      <section className="home-intro">
+      <section className="bs-intro bs-reveal">
 
-        <span className="eyebrow">INTRODUCING BROKER STREETS</span>
+        <div className="bs-intro-label">
+          <span className="bs-eyebrow">THE NEED FOR CHANGE</span>
+          <span className="bs-intro-index"></span>
+        </div>
 
-        <h2>
-          Built Around the Way
-          <br />
-          <span>Diamond Businesses Work.</span>
-        </h2>
+        <div className="bs-intro-grid">
 
-        <p>
-          Managing a diamond business involves multiple clients,
-          transactions and financial activities. Keeping everything
-          organized is essential. Broker Streets brings these
-          business activities into one platform to make management
-          more structured and convenient.
-        </p>
+          <h2>
+            Business management
+            <br />
+            shouldn't be
+            <br />
+            <span>complicated.</span>
+          </h2>
 
-        <Link to="/about" className="text-link">
-          Learn More About Us →
-        </Link>
+          <div>
+            <p>
+              Diamond businesses handle multiple deals,
+              dealers, payments and financial activities
+              every day.
+            </p>
+
+            <p>
+              Managing these through scattered spreadsheets,
+              WhatsApp conversations and physical records
+              can make information difficult to organize
+              and monitor.
+            </p>
+
+            <p className="bs-intro-highlight">
+              Broker Streets brings these activities
+              together in one organized digital workspace.
+            </p>
+
+            <Link to="/about" className="bs-text-link">
+              Discover Broker Streets ↗
+            </Link>
+          </div>
+
+        </div>
+
+        <div className="bs-problem-grid">
+
+          {[
+            {
+              number: "01",
+              title: "Scattered Information",
+              description: "Business details spread across multiple platforms.",
+            },
+            {
+              number: "02",
+              title: "Manual Record Keeping",
+              description: "Traditional methods make information management harder.",
+            },
+            {
+              number: "03",
+              title: "Limited Visibility",
+              description: "Keeping track of transactions and payments becomes difficult.",
+            },
+          ].map((item) => (
+            <div className="bs-problem-card" key={item.number}>
+              <span>{item.number}</span>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </div>
+          ))}
+
+        </div>
 
       </section>
 
+      {/* PLATFORM MODULES */}
 
-      {/* FEATURES */}
+      <section className="bs-modules bs-reveal">
 
-      <section className="home-features">
-
-        <div className="home-section-heading">
-
+        <div className="bs-section-top">
           <div>
-            <span className="eyebrow">WHAT WE OFFER</span>
+            <span className="bs-eyebrow">ONE CONNECTED WORKSPACE</span>
 
             <h2>
-              Everything You Need.
+              Everything your
               <br />
-              <span>One Connected Platform.</span>
+              business needs. <span>Connected.</span>
             </h2>
           </div>
 
           <p>
-            Simplify your business workflow with tools
-            designed around essential diamond business
-            management activities.
+            From managing business deals to monitoring
+            financial activities, access your essential
+            business management tools in one platform.
           </p>
-
         </div>
 
-        <div className="feature-grid">
+        <div className="bs-module-grid">
 
-          {features.map((feature) => (
-            <div className="home-feature-card" key={feature.number}>
+          {modules.map((module, index) => (
+            <article
+              className="bs-module-card"
+              key={module.number}
+              style={{ "--reveal-delay": `${index * 100}ms` }}
+            >
 
-              <div className="feature-card-top">
-                <span className="feature-number">
-                  {feature.number}
-                </span>
-
-                <span className="feature-symbol">
-                  {feature.icon}
-                </span>
+              <div className="bs-module-top">
+                <span>{module.number}</span>
+                <span className="bs-module-icon">{module.icon}</span>
               </div>
 
-              <h3>{feature.title}</h3>
+              <h3>{module.title}</h3>
 
-              <p>{feature.description}</p>
+              <p>{module.description}</p>
 
-              <Link to="/features" className="feature-link">
-                Explore Feature →
+              <ul>
+                {module.items.map((item) => (
+                  <li key={item}>
+                    <span>✓</span> {item}
+                  </li>
+                ))}
+              </ul>
+
+              <Link to="/features" className="bs-module-link">
+                Explore Module <span>↗</span>
               </Link>
 
-            </div>
+            </article>
           ))}
 
         </div>
 
-        <div className="features-bottom-link">
-          <Link to="/features" className="text-link">
-            Explore All Features →
-          </Link>
+        <div className="bs-modules-footer">
+          <span>ONE PLATFORM. MULTIPLE BUSINESS ACTIVITIES.</span>
+          <Link to="/features">Explore All Features →</Link>
         </div>
 
       </section>
 
+      {/* PRODUCT SHOWCASE */}
 
-      {/* HOW IT WORKS */}
+      <section className="bs-showcase bs-reveal">
 
-      <section className="home-process">
+        <div className="bs-showcase-content">
 
-        <div className="process-heading">
-          <span className="eyebrow">SIMPLE BY DESIGN</span>
-
-          <h2>
-            A Better Way to
-            <br />
-            <span>Manage Your Business.</span>
-          </h2>
-
-          <p>
-            A straightforward approach to organizing
-            and managing your business activities.
-          </p>
-        </div>
-
-        <div className="process-grid">
-
-          {steps.map((step) => (
-            <div className="process-card" key={step.number}>
-
-              <span className="process-number">
-                {step.number}
-              </span>
-
-              <div className="process-line"></div>
-
-              <h3>{step.title}</h3>
-
-              <p>{step.description}</p>
-
-            </div>
-          ))}
-
-        </div>
-
-        <div className="process-action">
-          <Link to="/how-it-works" className="button-outline">
-            See How It Works →
-          </Link>
-        </div>
-
-      </section>
-
-
-      {/* BENEFITS */}
-
-      <section className="home-benefits">
-
-        <div className="benefits-content">
-
-          <span className="eyebrow">
-            WHY BROKER STREETS
+          <span className="bs-eyebrow">
+            YOUR BUSINESS AT A GLANCE
           </span>
 
           <h2>
-            More Clarity.
+            Know what's happening
             <br />
-            Better Business
-            <br />
-            <span>Management.</span>
+            across your <span>business.</span>
           </h2>
 
           <p>
-            Focus on your business while keeping important
-            information organized and accessible through
-            a centralized platform.
+            Bring important business information into a
+            structured workspace. Access deal records,
+            dealer information, payments and financial
+            activities without switching between multiple
+            record-keeping methods.
           </p>
 
-          <Link to="/demo" className="button-primary">
+          <div className="bs-showcase-points">
+            <div><span>✓</span> Centralized information</div>
+            <div><span>✓</span> Organized business records</div>
+            <div><span>✓</span> Convenient financial overview</div>
+          </div>
+
+          <Link to="/how-it-works" className="bs-btn-primary">
+            See How It Works ↗
+          </Link>
+
+        </div>
+
+        <div className="bs-showcase-visual">
+
+          <div className="bs-showcase-card">
+
+            <div className="bs-showcase-header">
+              <div>
+                <span>BUSINESS WORKSPACE</span>
+                <h3>Manage with clarity.</h3>
+              </div>
+              <span className="bs-showcase-mark">BS.</span>
+            </div>
+
+            {[
+              ["◇", "Deals Management", "Organized business transactions"],
+              ["◎", "Dealer Management", "Connected business relationships"],
+              ["⇄", "Payments", "Structured payment records"],
+              ["▤", "Daily Finance", "Everyday financial activities"],
+              ["⌁", "Analytics", "Business insights and reporting"],
+            ].map(([icon, title, description]) => (
+              <div className="bs-showcase-feature" key={title}>
+                <span className="bs-showcase-feature-icon">{icon}</span>
+                <div>
+                  <strong>{title}</strong>
+                  <small>{description}</small>
+                </div>
+                <span className="bs-showcase-arrow">→</span>
+              </div>
+            ))}
+
+          </div>
+
+        </div>
+
+      </section>
+
+      {/* HOW IT WORKS */}
+
+      <section className="bs-process bs-reveal">
+
+        <div className="bs-process-heading">
+          <span className="bs-eyebrow">SIMPLE BY DESIGN</span>
+
+          <h2>
+            A simpler approach to
+            <br />
+            <span>business management.</span>
+          </h2>
+
+          <p>
+            Bring your essential business activities
+            into a more structured workflow.
+          </p>
+        </div>
+
+        <div className="bs-process-grid">
+
+          {[
+            {
+              number: "01",
+              title: "Bring Together",
+              description:
+                "Bring your business information and important records into one workspace.",
+            },
+            {
+              number: "02",
+              title: "Organize & Manage",
+              description:
+                "Manage deals, dealers, payments and everyday financial activities.",
+            },
+            {
+              number: "03",
+              title: "Review & Monitor",
+              description:
+                "Review organized records and stay informed about business activities.",
+            },
+          ].map((step, index) => (
+            <div
+              className="bs-process-card"
+              key={step.number}
+              style={{ "--reveal-delay": `${index * 120}ms` }}
+            >
+              <span>{step.number}</span>
+              <div className="bs-process-line" />
+              <h3>{step.title}</h3>
+              <p>{step.description}</p>
+            </div>
+          ))}
+
+        </div>
+
+        <div className="bs-process-action">
+          <Link to="/how-it-works" className="bs-btn-secondary">
+            Discover the Process →
+          </Link>
+        </div>
+
+      </section>
+
+      {/* BENEFITS */}
+
+      <section className="bs-benefits bs-reveal">
+
+        <div className="bs-benefits-content">
+
+          <span className="bs-eyebrow">WHY BROKER STREETS</span>
+
+          <h2>
+            Less complexity.
+            <br />
+            More <span>clarity.</span>
+          </h2>
+
+          <p>
+            A more organized way to manage your diamond
+            business, helping you keep essential
+            information accessible and business
+            activities structured.
+          </p>
+
+          <Link to="/demo" className="bs-btn-primary">
             Experience Broker Streets ↗
           </Link>
 
         </div>
 
-        <div className="benefits-list">
+        <div className="bs-benefits-list">
 
           {benefits.map((benefit, index) => (
-            <div className="benefit-item" key={index}>
-
-              <span className="benefit-check">✓</span>
-
-              <span>{benefit}</span>
-
+            <div
+              className="bs-benefit-item"
+              key={benefit}
+              style={{ "--reveal-delay": `${index * 70}ms` }}
+            >
+              <span>✓</span>
+              <p>{benefit}</p>
+              <small>0{index + 1}</small>
             </div>
           ))}
 
@@ -359,95 +618,82 @@ function Home() {
 
       </section>
 
-
       {/* FINAL CTA */}
 
-      <section className="home-cta">
+      <section className="bs-final-cta bs-reveal">
 
-        <span className="eyebrow">
-          LET'S MOVE FORWARD
-        </span>
+        <div className="bs-cta-decoration" />
+
+        <span className="bs-eyebrow">TAKE THE NEXT STEP</span>
 
         <h2>
-          Ready to Simplify
+          Bring your diamond
           <br />
-          Your Business Management?
+          business together.
         </h2>
 
         <p>
-          Discover a more organized approach to managing
-          your diamond business.
+          Discover a more organized way to manage
+          your business with Broker Streets.
         </p>
 
-        <Link to="/demo" className="cta-white-button">
-          Book Your Demo ↗
+        <Link to="/demo" className="bs-cta-button">
+          Book Your Personalised Demo ↗
         </Link>
+
+        <span className="bs-cta-bottom">
+          BROKER STREETS · FINANCIAL MANAGEMENT FOR DIAMOND BUSINESSES
+        </span>
 
       </section>
 
-
       {/* FOOTER */}
 
-      <footer className="home-footer">
+      <footer className="bs-footer">
 
-        <div className="footer-main">
+        <div className="bs-footer-main">
 
-          <div className="footer-brand">
-
-            <Link to="/" className="footer-logo">
-              BROKER <strong>STREETS</strong>
+          <div className="bs-footer-brand">
+            <Link to="/" className="bs-footer-logo">
+              BROKER <strong>STREETS.</strong>
             </Link>
 
             <p>
-              Simplifying financial management and
-              business operations for the diamond industry.
+              Bringing clarity and organization to
+              financial management for diamond businesses.
             </p>
-
           </div>
 
-          <div className="footer-column">
-
-            <h4>Explore</h4>
-
-            <Link to="/">Home</Link>
+          <div className="bs-footer-column">
+            <h4>Platform</h4>
             <Link to="/features">Features</Link>
-            <Link to="/pricing">Pricing</Link>
-            <Link to="/about">About Us</Link>
-
-          </div>
-
-          <div className="footer-column">
-
-            <h4>Resources</h4>
-
             <Link to="/how-it-works">How It Works</Link>
             <Link to="/industries">Industries</Link>
-            <Link to="/faq">FAQ</Link>
-            <Link to="/security">Security</Link>
-
+            <Link to="/pricing">Pricing</Link>
           </div>
 
-          <div className="footer-column">
+          <div className="bs-footer-column">
+            <h4>Company</h4>
+            <Link to="/about">About Us</Link>
+            <Link to="/contact">Contact</Link>
+            <Link to="/faq">FAQ</Link>
+            <Link to="/security">Security</Link>
+          </div>
 
+          <div className="bs-footer-column">
             <h4>Get Started</h4>
-
-            <Link to="/demo">Book a Demo</Link>
+            <Link to="/demo">Book a Demo ↗</Link>
             <Link to="/contact">Contact Us</Link>
-
           </div>
 
         </div>
 
-        <div className="footer-bottom">
-
+        <div className="bs-footer-bottom">
           <span>
             © {new Date().getFullYear()} Broker Streets. All rights reserved.
           </span>
 
-          <span>
-            Built for Better Business Management.
-          </span>
-
+          <span>Built for Better Business Management.</span>
         </div>
 
       </footer>

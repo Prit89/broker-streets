@@ -32,6 +32,7 @@ function Navbar() {
         <Link to="/pricing" onClick={closeMenus}>Pricing</Link>
         <Link to="/about" onClick={closeMenus}>About Us</Link>
         <Link to="/contact" onClick={closeMenus}>Contact</Link>
+        
 
         {/* Dropdown menu */}
         <div className="dropdown">
