@@ -10,10 +10,6 @@ function FeaturesCTA() {
 
       <div className="features-cta-redesign-content feature-reveal">
 
-        <span className="redesign-eyebrow">
-          GET STARTED
-        </span>
-
         <h2>
           Bring your business
           <br />

@@ -5,6 +5,7 @@ import FeaturesHero from "../components/features/FeaturesHero";
 import CoreFeatures from "../components/features/CoreFeatures";
 import Advantages from "../components/features/Advantages";
 import FeaturesCTA from "../components/features/FeaturesCTA";
+import Footer from "../components/Footer";
 
 function Features() {
   useEffect(() => {
@@ -36,6 +37,7 @@ function Features() {
       <CoreFeatures />
       <Advantages />
       <FeaturesCTA />
+      <Footer />
     </main>
   );
 }

@@ -78,7 +78,7 @@ const securityFaqs = [
 ];
 
 function Security() {
-  const [activeFaq, setActiveFaq] = useState(0);
+  const [activeFaq, setActiveFaq] = useState(null);
 
   const toggleFaq = (index) => {
     setActiveFaq((current) => (current === index ? null : index));

@@ -1102,6 +1102,283 @@
   }
 }
 
+/* 
+   BROKER STREETS - BRAND 
+*/
+
+.security-page {
+  --brand-primary: #1d5ca9;
+  --brand-secondary: #fdfdfd;
+  --brand-tertiary: #f3f7fc;
+  --brand-text: #17243b;
+  --brand-muted: #68778b;
+  --brand-light: #edf4fc;
+  --brand-border: #e4ebf3;
+
+  font-family: "Neue Montreal", Arial, sans-serif;
+  background: var(--brand-secondary);
+  color: var(--brand-text);
+}
+
+.security-page * {
+  box-sizing: border-box;
+}
+
+.security-page button,
+.security-page input {
+  font-family: inherit;
+}
+
+/* =========================================
+   HERO BRAND COLORS
+========================================= */
+
+.security-hero {
+  background: linear-gradient(
+    120deg,
+    #fdfdfd 0%,
+    #edf4fc 55%,
+    #fdfdfd 100%
+  );
+}
+
+.security-hero-bg {
+  background: #1d5ca9;
+  opacity: 0.12;
+}
+
+.security-eyebrow {
+  background: #fdfdfd;
+  border: 1px solid #dce7f4;
+  color: #1d5ca9;
+}
+
+.security-eyebrow-dot {
+  background: #1d5ca9;
+  box-shadow: 0 0 0 5px rgba(29, 92, 169, 0.12);
+}
+
+.security-hero h1,
+.security-intro h2,
+.security-section-heading h2,
+.security-process-heading h2,
+.security-privacy-content h2 {
+  color: #17243b;
+  letter-spacing: -1.2px;
+}
+
+.security-hero h1 .security-heading-blue,
+.security-intro h2 span,
+.security-section-heading h2 span,
+.security-process-heading h2 span,
+.security-privacy-content h2 span {
+  color: #1d5ca9;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.security-primary-btn {
+  background: #1d5ca9;
+  color: #fdfdfd;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.security-primary-btn:hover {
+  background: #164b8b;
+  box-shadow: 0 15px 30px rgba(29, 92, 169, 0.22);
+}
+
+.security-text-link {
+  color: #1d5ca9;
+}
+
+.security-cta-btn {
+  background: #fdfdfd;
+  color: #1d5ca9;
+  border-radius: 1px;
+}
+
+/* =========================================
+   SECURITY VISUAL
+========================================= */
+
+.security-glow {
+  background: #1d5ca9;
+  opacity: 0.18;
+}
+
+.security-orbit {
+  border-color: rgba(29, 92, 169, 0.25);
+}
+
+.security-main-shield {
+  background: linear-gradient(145deg, #fdfdfd, #edf4fc);
+  box-shadow: 0 25px 70px rgba(29, 92, 169, 0.16);
+}
+
+.security-float-card {
+  background: #fdfdfd;
+  border-color: #e4ebf3;
+  box-shadow: 0 15px 40px rgba(29, 92, 169, 0.09);
+}
+
+.security-float-icon {
+  background: #edf4fc;
+}
+
+.security-floating-dot {
+  background: #1d5ca9;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.security-features-section {
+  background: #f3f7fc;
+}
+
+.security-feature-card {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.security-feature-card:hover {
+  border-color: #1d5ca9;
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.10);
+  transform: translateY(-8px);
+}
+
+.security-feature-card::before,
+.security-card-line {
+  background: #1d5ca9;
+}
+
+.security-feature-icon {
+  background: #edf4fc;
+}
+
+.security-feature-tag,
+.security-card-arrow {
+  color: #1d5ca9;
+}
+
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.security-process-card {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.security-process-card:hover {
+  border-color: #1d5ca9;
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.10);
+}
+
+.security-process-top > span {
+  color: #1d5ca9;
+}
+
+.security-process-top > div {
+  background: #edf4fc;
+}
+
+/* =========================================
+   PRIVACY SECTION
+========================================= */
+
+.security-privacy-section {
+  background: #f3f7fc;
+}
+
+.privacy-circle {
+  border-color: rgba(29, 92, 169, 0.25);
+}
+
+.privacy-center-icon {
+  background: #fdfdfd;
+  box-shadow: 0 20px 55px rgba(29, 92, 169, 0.12);
+}
+
+.security-privacy-content > p {
+  color: #68778b;
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.security-faq-item {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.security-faq-item:hover,
+.security-faq-item.active {
+  border-color: #1d5ca9;
+  box-shadow: 0 10px 30px rgba(29, 92, 169, 0.08);
+}
+
+.security-faq-question {
+  color: #17243b;
+}
+
+.security-faq-icon {
+  background: #edf4fc;
+  color: #1d5ca9;
+}
+
+.security-faq-item.active .security-faq-icon {
+  background: #1d5ca9;
+  color: #fdfdfd;
+}
+
+.security-faq-answer p {
+  color: #68778b;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.security-cta {
+  background: linear-gradient(
+    120deg,
+    #164b8b,
+    #1d5ca9
+  );
+  border-radius: 16px;
+}
+
+.security-cta-btn:hover {
+  background: #edf4fc;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.security-page h1,
+.security-page h2,
+.security-page h3,
+.security-page p,
+.security-page a,
+.security-page button {
+  font-family: "Neue Montreal", Arial, sans-serif;
+}
+
 /* =========================================
    ACCESSIBILITY
 ========================================= */
@@ -1113,6 +1390,157 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
+}
+
+
+/* =========================================
+   MODERN ANIMATIONS AND EFFECTS
+   Paste at the very end of Security.css
+========================================= */
+
+/* Needed for scroll animations: "hidden" blocks them, "clip" does not */
+.security-page { overflow: clip; }
+
+/* Hero headline, line by line */
+.security-hero h1 span { animation: secRise 0.8s ease 0.25s both; }
+.security-hero h1 .security-heading-blue { animation-delay: 0.45s; }
+
+/* Shield pulse rings */
+.security-main-shield::before,
+.security-main-shield::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid #1d5ca9;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  animation: secPulse 3.2s ease-out infinite;
+}
+.security-main-shield::after { animation-delay: 1.6s; }
+
+.security-check,
+.security-trust-note > span {
+  animation: secPop 0.5s cubic-bezier(0.3, 1.8, 0.5, 1) 1.2s both;
+}
+
+/* Button shine */
+.security-primary-btn,
+.security-cta-btn {
+  position: relative;
+  overflow: hidden;
+}
+.security-primary-btn::after,
+.security-cta-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(150, 190, 240, 0.45), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+.security-primary-btn:hover::after,
+.security-cta-btn:hover::after { left: 130%; }
+
+/* Cursor spotlight on cards */
+.security-page .security-feature-card:hover,
+.security-page .security-process-card:hover {
+  background-image: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(29, 92, 169, 0.1),
+    transparent 70%
+  );
+}
+
+.security-process-top > div { transition: translate 0.3s ease, rotate 0.3s ease; }
+.security-process-card:hover .security-process-top > div {
+  translate: 0 -5px;
+  rotate: -8deg;
+}
+
+/* CTA light sweep */
+.security-cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -40%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(253, 253, 253, 0.12), transparent);
+  pointer-events: none;
+  animation: secSweep 6s ease-in-out infinite;
+}
+
+/* Scroll effects (supporting browsers; others show content normally) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .security-intro-left,
+    .security-intro-right,
+    .security-section-heading,
+    .security-process-heading,
+    .security-faq-heading,
+    .security-faq-item,
+    .security-privacy-visual,
+    .security-privacy-content,
+    .security-page .security-feature-card,
+    .security-process-card,
+    .security-cta {
+      animation: secRise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+
+    /* Stagger side-by-side cards */
+    .security-page article:nth-child(2):not(.security-faq-item) {
+      animation-range: entry 10% entry 70%;
+    }
+    .security-page article:nth-child(3):not(.security-faq-item) {
+      animation-range: entry 20% entry 80%;
+    }
+
+    /* Progress bar */
+    .security-page::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: 3px;
+      z-index: 1000;
+      background: #1d5ca9;
+      transform-origin: left;
+      animation: secProgress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
+@keyframes secRise {
+  from { opacity: 0; translate: 0 36px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes secPop {
+  from { opacity: 0; scale: 0.4; }
+  to { opacity: 1; scale: 1; }
+}
+@keyframes secPulse {
+  from { opacity: 0.5; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.55); }
+}
+@keyframes secSweep {
+  0%, 55% { left: -40%; }
+  100% { left: 120%; }
+}
+@keyframes secProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .security-hero h1 span { animation-delay: 0s !important; }
+  .security-main-shield::before,
+  .security-main-shield::after,
+  .security-cta::after { display: none; }
 }

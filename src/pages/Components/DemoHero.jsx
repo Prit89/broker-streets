@@ -31,10 +31,6 @@ function DemoHero() {
             Book Your Free Demo
           </a>
 
-          <a href="#demo-features" className="demo-secondary-btn">
-            Explore Features
-          </a>
-
         </div>
 
         {/* Trust Information */}
