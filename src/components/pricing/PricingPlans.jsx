@@ -5,10 +5,9 @@ import "./PricingPlans.css";
 
 const plans = [
   {
-    name: "Starter",
+    name: "Basic",
     subtitle: "For small diamond businesses and independent brokers.",
-    description:
-      "Everything you need to organise your daily business operations.",
+    description: "Everything you need to organise your daily business operations.",
     features: [
       "Deal management",
       "Dealer management",
@@ -18,15 +17,14 @@ const plans = [
       "Standard support",
     ],
     button: "Get Started",
-    type: "starter",
+    type: "basic",
   },
   {
     name: "Professional",
     subtitle: "For growing diamond traders and brokerage firms.",
-    description:
-      "More control, deeper insights and better financial visibility.",
+    description: "More control, deeper insights and better financial visibility.",
     features: [
-      "Everything in Starter",
+      "Everything in Basic",
       "Advanced analytics",
       "Brokerage tracking",
       "Bookkeeping",
@@ -40,8 +38,7 @@ const plans = [
   {
     name: "Enterprise",
     subtitle: "For established businesses with specific requirements.",
-    description:
-      "A flexible solution built around your business needs.",
+    description: "A flexible solution built around your business needs.",
     features: [
       "Everything in Professional",
       "Customised workflows",
@@ -60,51 +57,70 @@ function PricingPlans() {
     <section className="pricing-plans-section" id="plans">
 
       <div className="pricing-plans-heading">
-        <div>
-          <span className="pricing-small-label">OUR PLANS</span>
+        <span className="pricing-small-label">
+          SIMPLE & TRANSPARENT PLANS
+        </span>
 
-          <h2>
-            Find your way
-            <br />
-            <span>to better management.</span>
-          </h2>
-        </div>
+        <h2>
+          The right plan for
+          <br />
+          <span>your business.</span>
+        </h2>
 
         <p>
-          From independent brokers to established diamond
-          businesses, choose the level of support and
-          functionality that suits your operations.
+          Everything your diamond business needs to stay
+          organised, manage operations and grow with confidence.
         </p>
       </div>
 
       <div className="pricing-container">
 
-        {plans.map((plan, index) => (
+        {plans.map((plan) => (
           <div
             className={`pricing-card pricing-${plan.type}`}
             key={plan.name}
-            style={{ "--card-delay": `${index * 130}ms` }}
           >
 
-            {plan.popular && (
-              <div className="popular-tag">
-                ✦ MOST POPULAR
-              </div>
-            )}
-
             <div className="pricing-card-top">
-              <span>PLAN / 0{index + 1}</span>
+              <h3>{plan.name}</h3>
 
-              <div className="plan-symbol">
-                {index === 0 ? "◇" : index === 1 ? "✦" : "◈"}
-              </div>
+              {plan.popular && (
+                <span className="popular-tag">
+                  MOST POPULAR
+                </span>
+              )}
             </div>
 
-            <h3>{plan.name}</h3>
+            <p className="plan-subtitle">
+              {plan.subtitle}
+            </p>
 
-            <p className="plan-subtitle">{plan.subtitle}</p>
+            <div className="pricing-price">
+              <h4>
+                {plan.type === "enterprise" ? "Custom" : "Let's talk"}
+              </h4>
+              <span>
+                {plan.type === "enterprise"
+                  ? "Tailored pricing"
+                  : "Find the right solution"}
+              </span>
+            </div>
 
-            <p className="plan-description">{plan.description}</p>
+            <p className="plan-description">
+              {plan.description}
+            </p>
+
+            <Link
+              to={
+                plan.type === "enterprise"
+                  ? "/custom-solution"
+                  : "/contact"
+              }
+              className="pricing-btn"
+            >
+              {plan.button}
+              <span>↗</span>
+            </Link>
 
             <div className="plan-divider"></div>
 
@@ -121,23 +137,18 @@ function PricingPlans() {
               ))}
             </ul>
 
-            <Link
-              to={index === 2 ? "/custom-solution" : "/contact"}
-              className="pricing-btn"
-            >
-              {plan.button}
-              <span>↗</span>
-            </Link>
-
-            <div className="pricing-card-bottom">
-              <span>BROKER STREETS</span>
-              <span>0{index + 1} / 03</span>
-            </div>
-
           </div>
         ))}
 
       </div>
+
+      <div className="pricing-bottom-note">
+        <p>
+          Need something different?
+          <Link to="/contact"> Let's talk about your requirements ↗</Link>
+        </p>
+      </div>
+
     </section>
   );
 }

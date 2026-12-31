@@ -195,7 +195,7 @@
 .faq-bottom a {
   flex-shrink: 0;
   padding: 14px 22px;
-  border-radius: 9px;
+  border-radius: 1px;
   color: white;
   background: #2868d7;
   text-decoration: none;

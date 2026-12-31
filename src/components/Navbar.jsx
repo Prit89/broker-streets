@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
-import logo from "../assets/transparent-logo-1.png";
+import logo from "../assets/BS1.png";
 import "./Navbar.css";
 
 function Navbar() {
@@ -59,16 +59,16 @@ function Navbar() {
         </NavLink>
 
         {/* MORE DROPDOWN */}
-        <div className={`dropdown ${dropdownOpen ? "dropdown-open" : ""}`}>
+        <div
+          className={`dropdown ${dropdownOpen ? "dropdown-open" : ""}`}
+          onMouseLeave={() => setDropdownOpen(false)}
+        >
           <button
             className="dropdown-btn"
             onClick={() => setDropdownOpen(!dropdownOpen)}
             aria-expanded={dropdownOpen}
           >
             More
-            <span className="dropdown-arrow">
-              {dropdownOpen ? "⌃" : "⌄"}
-            </span>
           </button>
 
           {dropdownOpen && (
@@ -104,5 +104,6 @@ function Navbar() {
     </header>
   );
 }
+
 
 export default Navbar;

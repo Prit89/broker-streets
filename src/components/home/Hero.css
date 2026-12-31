@@ -2,7 +2,7 @@
 .bs-hero {
   position: relative;
   min-height: 680px;
-  padding: 100px 8%;
+  padding: 55px 8%;
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
   align-items: center;

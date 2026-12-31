@@ -1,5 +1,5 @@
 import React from "react";
-function DemoFrom() {
+function DemoForm() {
   return (
     <section className="demo-form-section" id="demo-form">
       <div className="demo-form-container">
@@ -83,4 +83,4 @@ function DemoFrom() {
   );
 }
 
-export default DemoFrom;
+export default DemoForm;

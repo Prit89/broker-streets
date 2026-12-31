@@ -6,7 +6,7 @@
   position: relative;
   overflow: hidden;
   padding: 110px 7% 25px;
-  background: #b3cae8;
+  background: #b9d7f9;
   color: white;
 }
 
@@ -40,7 +40,7 @@
 }
 
 .features-cta-redesign .redesign-eyebrow {
-  color: #b7d2f3;
+  color: #066ae4;
 }
 
 .features-cta-redesign h2 {
@@ -78,21 +78,21 @@
   gap: 25px;
   min-height: 49px;
   padding: 0 22px;
-  background: white;
-  color: var(--feature-blue);
-  border-radius: 5px;
+  background: #1d5ca9;
+  color: #ffffff;
+  border-radius: 1px;
   font-size: 13px;
   font-weight: 700;
   transition: 0.3s ease;
 }
 
 .features-cta-redesign-actions a:hover {
-  background: #e7f0fc;
+  background: #174b8b;
   transform: translateY(-3px);
 }
 
 .features-cta-redesign-actions > span {
-  color: #b9cce3;
+  color: #17243b;
   font-size: 10px;
   letter-spacing: 1px;
 }
@@ -108,7 +108,7 @@
   border-top: 1px solid rgba(255, 255, 255, 0.17);
   display: flex;
   justify-content: space-between;
-  color: #b9cce3;
+  color: #1d5ca9;
   font-size: 9px;
   letter-spacing: 1px;
 }

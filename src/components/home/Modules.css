@@ -5,7 +5,7 @@
 
 .bs-modules {
   width: 100%;
-  padding: 110px 8%;
+  padding: 70px 8%;
   background: #fff;
 
   opacity: 1;
@@ -14,9 +14,7 @@
   animation: bsModulesFadeIn 0.8s ease both;
 }
 
-/* =========================================
-   SECTION HEADING
-========================================= */
+/* SECTION HEADING*/
 
 .bs-section-top {
   display: flex;

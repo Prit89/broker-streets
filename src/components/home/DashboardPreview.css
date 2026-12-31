@@ -202,7 +202,6 @@
   border-radius: 3px 3px 0 0;
   background: linear-gradient(180deg, #70a4df, #1d5ca9);
   transform-origin: bottom;
-  animation: bsBarGrow 0.8s var(--bar-delay) ease both;
 }
 
 .bs-chart-months {
