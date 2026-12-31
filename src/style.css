@@ -4003,3 +4003,80 @@ html {
 }
 
 
+/* CTA glow */
+
+.bs-final-cta {
+  position: relative;
+  overflow: hidden;
+}
+
+.bs-cta-decoration {
+  animation: bsCtaGlow 5s ease-in-out infinite alternate;
+}
+
+@keyframes bsCtaGlow {
+  from {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .bs-floating-diamond {
+    opacity: 0.25;
+  }
+
+  .diamond-two,
+  .diamond-four,
+  .sparkle-two {
+    display: none;
+  }
+
+  .bs-diamond-sparkle {
+    font-size: 16px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .bs-reveal,
+  .bs-module-card,
+  .bs-process-card {
+    opacity: 1;
+    transform: none;
+  }
+}
+.industry-image {     
+  width: 100%;
+  max-width: 500px;
+  height: 350px;
+  overflow: hidden;   
+  border-radius: 14px;
+}
+.industry-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.industry-image:hover img {
+  transform: scale(1.05);
+}
