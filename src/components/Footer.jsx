@@ -1,57 +1,81 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import "./Footer.css";
 
+const columns = [
+  {
+    title: "Platform",
+    links: [
+      ["Features", "/features"],
+      ["How It Works", "/how-it-works"],
+      ["Industries", "/industries"],
+      ["Pricing", "/pricing"],
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      ["About Us", "/about"],
+      ["Contact", "/contact"],
+      ["FAQ", "/faq"],
+      ["Security", "/security"],
+    ],
+  },
+];
+
 function Footer() {
   return (
     <footer className="bs-footer">
+      <div className="bs-footer-inner">
+        <div className="bs-footer-main">
+          <div className="bs-footer-brand">
+            <Link to="/" className="bs-footer-logo">
+              BROKER <strong>STREETS.</strong>
+            </Link>
+            <p>
+              Bringing clarity and organization to financial management for
+              diamond businesses.
+            </p>
+          </div>
 
-      <div className="bs-footer-main">
+          {columns.map((column) => (
+            <nav
+              key={column.title}
+              className="bs-footer-column"
+              aria-label={column.title}
+            >
+              <h4>{column.title}</h4>
+              {column.links.map(([label, path]) => (
+                <Link key={label} to={path}>
+                  {label}
+                </Link>
+              ))}
+            </nav>
+          ))}
 
-        <div className="bs-footer-brand">
-          <Link to="/" className="bs-footer-logo">
-            BROKER <strong>STREETS.</strong>
-          </Link>
-
-          <p>
-            Bringing clarity and organization to
-            financial management for diamond businesses.
-          </p>
+          <div className="bs-footer-cta">
+            {/* Brilliant-cut diamond outline */}
+            <svg className="bs-footer-gem" viewBox="0 0 120 100" aria-hidden="true">
+              <path d="M30 8H90L116 36L60 96L4 36Z M4 36H116 M30 8L42 36L60 8L78 36L90 8 M42 36L60 96L78 36" />
+            </svg>
+            <h4>Get Started</h4>
+            <p>See how your accounts look when everything is in one place.</p>
+            <Link to="/demo" className="bs-footer-button">
+              Book a Demo <span aria-hidden="true">↗</span>
+            </Link>
+            <Link to="/contact" className="bs-footer-secondary">
+              Contact Us
+            </Link>
+          </div>
         </div>
 
-        <div className="bs-footer-column">
-          <h4>Platform</h4>
-          <Link to="/features">Features</Link>
-          <Link to="/how-it-works">How It Works</Link>
-          <Link to="/industries">Industries</Link>
-          <Link to="/pricing">Pricing</Link>
+        <div className="bs-footer-bottom">
+          <span>
+            © {new Date().getFullYear()} Broker Streets. All rights reserved.
+          </span>
+          <span>Built for Better Business Management.</span>
         </div>
-
-        <div className="bs-footer-column">
-          <h4>Company</h4>
-          <Link to="/about">About Us</Link>
-          <Link to="/contact">Contact</Link>
-          <Link to="/faq">FAQ</Link>
-          <Link to="/security">Security</Link>
-        </div>
-
-        <div className="bs-footer-column">
-          <h4>Get Started</h4>
-          <Link to="/demo">Book a Demo ↗</Link>
-          <Link to="/contact">Contact Us</Link>
-        </div>
-
       </div>
-
-      <div className="bs-footer-bottom">
-        <span>
-          © {new Date().getFullYear()} Broker Streets. All rights reserved.
-        </span>
-
-        <span>Built for Better Business Management.</span>
-      </div>
-
     </footer>
   );
 }

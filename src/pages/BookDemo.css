@@ -42,7 +42,7 @@
 
 .demo-hero {
   min-height: 480px;
-  padding: 100px 8%;
+  padding: 65px 8%;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -90,77 +90,11 @@
 }
 
 /* =====================================
-   DEMO FORM SECTION
-===================================== */
-
-.demo-form {
-  padding: 85px 20px;
-  background: #ffffff;
-}
-
-.demo-form form {
-  width: 100%;
-  max-width: 650px;
-  margin: 0 auto;
-  padding: 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  background: #ffffff;
-  border: 1px solid #e4eaf2;
-  border-radius: 12px;
-  box-shadow: 0 10px 35px rgba(29, 92, 169, 0.07);
-}
-
-.demo-form input,
-.demo-form select {
-  width: 100%;
-  min-height: 52px;
-  padding: 14px 16px;
-  border: 1px solid #dce3ed;
-  border-radius: 6px;
-  background: #ffffff;
-  color: #172b45;
-  font-size: 15px;
-  font-family: inherit;
-  outline: none;
-  transition: border-color 0.2s ease;
-}
-
-.demo-form input::placeholder {
-  color: #8995a5;
-}
-
-.demo-form input:focus,
-.demo-form select:focus {
-  border-color: #1d5ca9;
-  box-shadow: 0 0 0 3px rgba(29, 92, 169, 0.1);
-}
-
-.demo-form button {
-  min-height: 52px;
-  padding: 14px 24px;
-  border: none;
-  border-radius: 6px;
-  background: #1d5ca9;
-  color: #ffffff;
-  font-size: 16px;
-  font-weight: 600;
-  font-family: inherit;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.demo-form button:hover {
-  background: #15477f;
-}
-
-/* =====================================
    FEATURES SECTION
 ===================================== */
 
 .demo-features {
-  padding: 85px 8%;
+  padding: 65px 8%;
   background: #f4f7fb;
 }
 
@@ -202,7 +136,7 @@
 ===================================== */
 
 .demo-process {
-  padding: 85px 8%;
+  padding: 55px 3%;
   background: #ffffff;
 }
 
