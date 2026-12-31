@@ -1,6 +1,6 @@
 
 import React from "react";
-
+import "./DemoFeatures.css";
 function DemoFeatures() {
   return (
     <section className="demo-features">

@@ -1,0 +1,39 @@
+
+/* =====================================
+   PROCESS SECTION
+===================================== */
+
+.demo-process {
+  padding: 85px 8%;
+  background: #ffffff;
+}
+
+.demo-process > div {
+  max-width: 800px;
+  margin: 18px auto;
+  padding: 25px 30px;
+  border-left: 4px solid #1d5ca9;
+  background: #f4f7fb;
+  border-radius: 0 8px 8px 0;
+}
+
+.demo-process h3 {
+  color: #172b45;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.demo-process p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .demo-process {
+    padding: 65px 20px;
+  }
+
+  .demo-process > div {
+    padding: 22px 20px;
+  }
+}

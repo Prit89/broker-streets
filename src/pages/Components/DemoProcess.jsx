@@ -1,6 +1,6 @@
 
 import React from "react";
-
+import "./DemoProcess.css";
 function DemoProcess() {
   return (
     <section className="demo-process">

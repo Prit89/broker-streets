@@ -1,6 +1,6 @@
 
 import React from "react";
-
+import "./DemoFAQ.css";
 function DemoFAQ() {
   return (
     <section className="demo-faq">
