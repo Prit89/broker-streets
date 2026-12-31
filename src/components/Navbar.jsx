@@ -50,52 +50,12 @@ function Navbar() {
           Pricing
         </NavLink>
 
-        <NavLink to="/about" className={navClass} onClick={closeMenus}>
-          About Us
-        </NavLink>
-
         <NavLink to="/contact" className={navClass} onClick={closeMenus}>
           Contact
         </NavLink>
 
         {/* MORE DROPDOWN */}
-        <div
-          className={`dropdown ${dropdownOpen ? "dropdown-open" : ""}`}
-          onMouseLeave={() => setDropdownOpen(false)}
-        >
-          <button
-            className="dropdown-btn"
-            onClick={() => setDropdownOpen(!dropdownOpen)}
-            aria-expanded={dropdownOpen}
-          >
-            More
-          </button>
-
-          {dropdownOpen && (
-            <div className="dropdown-menu">
-              <NavLink to="/how-it-works" className={navClass} onClick={closeMenus}>
-                How It Works
-              </NavLink>
-
-              <NavLink to="/industries" className={navClass} onClick={closeMenus}>
-                Industries We Serve
-              </NavLink>
-
-              <NavLink to="/security" className={navClass} onClick={closeMenus}>
-                Security & Data Protection
-              </NavLink>
-
-              <NavLink to="/faq" className={navClass} onClick={closeMenus}>
-                FAQ
-              </NavLink>
-
-              <NavLink to="/custom-solutions" className={navClass} onClick={closeMenus}>
-                Custom Solutions
-              </NavLink>
-            </div>
-          )}
-        </div>
-
+        
         {/* DEMO BUTTON */}
         <NavLink to="/demo" className="nav-cta" onClick={closeMenus}>
           Book a Demo <span>↗</span>

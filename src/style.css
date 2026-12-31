@@ -3563,25 +3563,6 @@ html {
 
 /* BUTTON ANIMATIONS */
 
-.bs-btn-primary,
-.bs-btn-secondary,
-.bs-cta-button {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background 0.3s ease;
-}
-
-.bs-btn-primary:hover,
-.bs-cta-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 25px rgba(29, 92, 169, 0.22);
-}
-
-.bs-btn-secondary:hover {
-  transform: translateY(-3px);
-}
-
 /* PRODUCT SCREENSHOT SHOWCASE */
 
 .bs-product-showcase {
@@ -3934,53 +3915,6 @@ html {
 
 /* Buttons */
 
-.bs-btn-primary,
-.bs-btn-secondary,
-.bs-cta-button {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background-color 0.3s ease;
-}
-
-.bs-btn-primary:hover,
-.bs-btn-secondary:hover,
-.bs-cta-button:hover {
-  transform: translateY(-3px);
-}
-
-.bs-btn-primary span,
-.bs-module-link {
-  transition: transform 0.3s ease;
-}
-
-.bs-btn-primary:hover span {
-  transform: translate(3px, -3px);
-}
-
-/* Showcase features */
-
-.bs-showcase-feature {
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.bs-showcase-feature:hover {
-  transform: translateX(5px);
-}
-
-/* Benefits */
-
-.bs-benefit-item {
-  transition:
-    transform 0.3s ease,
-    padding-left 0.3s ease;
-}
-
-.bs-benefit-item:hover {
-  transform: translateX(5px);
-}
 
 /* Hero decorative elements */
 

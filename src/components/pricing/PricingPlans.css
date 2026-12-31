@@ -5,7 +5,7 @@
 
 .pricing-plans-section {
   width: 100%;
-  padding: 110px 7%;
+  padding: 60px 7%;
   background: #fdfdfd;
   color: #172b45;
   font-family: "Neue Montreal", Arial, sans-serif;
@@ -16,9 +16,9 @@
   box-sizing: border-box;
 }
 
-/* =====================================
+/*
    HEADING
-===================================== */
+*/
 
 .pricing-plans-heading {
   max-width: 700px;
@@ -55,9 +55,9 @@
   line-height: 1.7;
 }
 
-/* =====================================
+/* 
    PRICING CONTAINER
-===================================== */
+*/
 
 .pricing-container {
   display: grid;

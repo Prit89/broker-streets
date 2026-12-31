@@ -36,6 +36,227 @@
   line-height: 1.7;
 }
 
+ HEAD
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.demo-hero {
+  min-height: 480px;
+  padding: 65px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    #edf4fc 0%,
+    #fdfdfd 55%,
+    #eaf2fc 100%
+  );
+}
+
+.demo-hero h1 {
+  max-width: 850px;
+  color: #172b45;
+  font-size: clamp(38px, 5.5vw, 64px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.demo-hero p {
+  max-width: 650px;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.demo-hero a {
+  display: inline-block;
+  padding: 15px 32px;
+  background: #1d5ca9;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.demo-hero a:hover {
+  background: #15477f;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   FEATURES SECTION
+===================================== */
+
+.demo-features {
+  padding: 65px 8%;
+  background: #f4f7fb;
+}
+
+.demo-features .feature-list {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.demo-features .feature-list > div {
+  padding: 32px 25px;
+  background: #ffffff;
+  border: 1px solid #e6ebf2;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.demo-features .feature-list > div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(29, 92, 169, 0.09);
+}
+
+.demo-features h3 {
+  color: #1d5ca9;
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.demo-features p {
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+/* =====================================
+   PROCESS SECTION
+===================================== */
+
+.demo-process {
+  padding: 55px 3%;
+  background: #ffffff;
+}
+
+.demo-process > div {
+  max-width: 800px;
+  margin: 18px auto;
+  padding: 25px 30px;
+  border-left: 4px solid #1d5ca9;
+  background: #f4f7fb;
+  border-radius: 0 8px 8px 0;
+}
+
+.demo-process h3 {
+  color: #172b45;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.demo-process p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+/* =====================================
+   FAQ SECTION
+===================================== */
+
+.demo-faq {
+  padding: 85px 20px;
+  background: #f4f7fb;
+}
+
+.demo-faq details {
+  max-width: 850px;
+  margin: 14px auto;
+  padding: 22px 25px;
+  background: #ffffff;
+  border: 1px solid #e2e9f2;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.demo-faq details[open] {
+  border-color: #1d5ca9;
+}
+
+.demo-faq summary {
+  color: #172b45;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 30px;
+}
+
+.demo-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.demo-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: -4px;
+  color: #1d5ca9;
+  font-size: 25px;
+}
+
+.demo-faq details[open] summary::after {
+  content: "−";
+}
+
+.demo-faq details p {
+  margin: 15px 0 0;
+  font-size: 15px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+  .demo-hero {
+    min-height: 400px;
+    padding: 75px 6%;
+  }
+
+  .demo-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .demo-hero p {
+    font-size: 16px;
+  }
+
+  .demo-form,
+  .demo-features,
+  .demo-process,
+  .demo-faq {
+    padding: 65px 20px;
+  }
+
+  .demo-form form {
+    padding: 25px 20px;
+  }
+
+  .demo-features .feature-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .demo-process > div {
+    padding: 22px 20px;
+  }
+}
+
+
 @media (max-width: 480px) {
   .book-demo-page h2 {
     font-size: 28px;
