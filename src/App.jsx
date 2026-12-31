@@ -48,7 +48,6 @@ function App() {
         <Route path="/security" element={<Security />} />
         <Route path="/faq" element={<FAQ />} />
         <Route path="/custom-solutions" element={<CustomSolutions />} />  
-        {/* Book Demo Page */}
         <Route path="/demo" element={<BookDemo />} />
       </Routes>
     </>

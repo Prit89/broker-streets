@@ -25,16 +25,14 @@ function Navbar() {
 
       {/* MOBILE MENU BUTTON */}
       <button
-        className={`menu-toggle ${menuOpen ? "open" : ""}`}
-        onClick={() => {
-          setMenuOpen(!menuOpen);
-          setDropdownOpen(false);
-        }}
-        aria-label="Toggle navigation"
-        aria-expanded={menuOpen}
-      >
-        {menuOpen ? "✕" : "☰"}
-      </button>
+          type="button"
+          className="menu-toggle"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
 
       {/* NAVIGATION */}
       <nav className={`nav-links ${menuOpen ? "show" : ""}`}>

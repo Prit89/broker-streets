@@ -1102,9 +1102,7 @@
   }
 }
 
-/* 
-   BROKER STREETS - BRAND 
-*/
+
 
 .security-page {
   --brand-primary: #1d5ca9;
@@ -1500,19 +1498,6 @@
     }
     .security-page article:nth-child(3):not(.security-faq-item) {
       animation-range: entry 20% entry 80%;
-    }
-
-    /* Progress bar */
-    .security-page::before {
-      content: "";
-      position: fixed;
-      inset: 0 0 auto;
-      height: 3px;
-      z-index: 1000;
-      background: #1d5ca9;
-      transform-origin: left;
-      animation: secProgress linear both;
-      animation-timeline: scroll(root);
     }
   }
 }
