@@ -1,0 +1,367 @@
+
+/* =====================================
+   PRICING PLANS - GLOBAL
+===================================== */
+
+.pricing-plans-section {
+  width: 100%;
+  padding: 60px 7%;
+  background: #fdfdfd;
+  color: #172b45;
+  font-family: "Neue Montreal", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.pricing-plans-section * {
+  box-sizing: border-box;
+}
+
+/*
+   HEADING
+*/
+
+.pricing-plans-heading {
+  max-width: 700px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.pricing-small-label {
+  display: inline-block;
+  color: #1d5ca9;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  margin-bottom: 22px;
+}
+
+.pricing-plans-heading h2 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -2.5px;
+  margin: 0;
+}
+
+.pricing-plans-heading h2 span {
+  color: #1d5ca9;
+}
+
+.pricing-plans-heading p {
+  max-width: 490px;
+  margin: 22px auto 0;
+  color: #788391;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* 
+   PRICING CONTAINER
+*/
+
+.pricing-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1250px;
+  margin: 0 auto;
+  border: 1px solid #e4e9ef;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* =====================================
+   PRICING CARD
+===================================== */
+
+.pricing-card {
+  position: relative;
+  padding: 36px 30px 38px;
+  background: #ffffff;
+  border-right: 1px solid #e4e9ef;
+  display: flex;
+  flex-direction: column;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+  animation: pricingFadeUp 0.7s ease both;
+}
+
+.pricing-card:last-child {
+  border-right: none;
+}
+
+.pricing-card:hover {
+  background: #f8faff;
+}
+
+.pricing-professional {
+  background: #f7faff;
+}
+
+.pricing-professional:hover {
+  background: #f0f5fc;
+}
+
+/* =====================================
+   CARD TOP
+===================================== */
+
+.pricing-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  min-height: 30px;
+}
+
+.pricing-card-top h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.popular-tag {
+  padding: 6px 9px;
+  border-radius: 4px;
+  background: #e8f0fb;
+  color: #1d5ca9;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+/* =====================================
+   SUBTITLE
+===================================== */
+
+.plan-subtitle {
+  min-height: 48px;
+  margin: 13px 0 22px;
+  color: #788391;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   PRICE
+===================================== */
+
+.pricing-price {
+  padding: 19px 0;
+  border-top: 1px solid #e8ecf1;
+}
+
+.pricing-price h4 {
+  margin: 0 0 7px;
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.pricing-price span {
+  color: #8993a0;
+  font-size: 12px;
+}
+
+/* =====================================
+   DESCRIPTION
+===================================== */
+
+.plan-description {
+  min-height: 55px;
+  margin: 5px 0 20px;
+  color: #657181;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.pricing-btn {
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border: 1px solid #dce3eb;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #172b45;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.pricing-btn span {
+  transition: transform 0.25s ease;
+}
+
+.pricing-btn:hover {
+  border-color: #1d5ca9;
+  color: #1d5ca9;
+}
+
+.pricing-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+.pricing-professional .pricing-btn {
+  background: #1d5ca9;
+  color: #ffffff;
+  border-color: #1d5ca9;
+}
+
+.pricing-professional .pricing-btn:hover {
+  background: #174b8b;
+}
+
+/* =====================================
+   FEATURES
+===================================== */
+
+.plan-divider {
+  width: 100%;
+  height: 1px;
+  background: #e8ecf1;
+  margin: 29px 0 23px;
+}
+
+.features-heading {
+  color: #8993a0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  margin-bottom: 19px;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-bottom: 15px;
+  color: #445366;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.feature-check {
+  flex-shrink: 0;
+  color: #1d5ca9;
+  font-weight: 700;
+}
+
+/* =====================================
+   BOTTOM NOTE
+===================================== */
+
+.pricing-bottom-note {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.pricing-bottom-note p {
+  color: #7c8795;
+  font-size: 13px;
+}
+
+.pricing-bottom-note a {
+  color: #1d5ca9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pricing-bottom-note a:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   ANIMATION
+===================================== */
+
+@keyframes pricingFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+  .pricing-plans-section {
+    padding: 85px 5%;
+  }
+
+  .pricing-container {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+
+  .pricing-card {
+    border-right: none;
+    border-bottom: 1px solid #e4e9ef;
+  }
+
+  .pricing-card:last-child {
+    border-bottom: none;
+  }
+
+  .plan-subtitle,
+  .plan-description {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-plans-section {
+    padding: 70px 5%;
+  }
+
+  .pricing-plans-heading {
+    margin-bottom: 40px;
+  }
+
+  .pricing-plans-heading h2 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .pricing-plans-heading p {
+    font-size: 14px;
+  }
+
+  .pricing-card {
+    padding: 28px 22px;
+  }
+
+  .pricing-card-top h3 {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-card {
+    animation: none;
+    transition: none;
+  }
+}

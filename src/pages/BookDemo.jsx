@@ -1,9 +1,19 @@
+
+import React from "react";
+
+import "./BookDemo.css";
+
+import DemoHero from "../components/Demo/DemoHero";
+import Footer from "../components/Footer";
+import WhatYouWillSee from "../components/Demo/WhatYouWillSee";
+
 function BookDemo() {
   return (
-    <section className="page-container">
-      <h1>Book a Demo</h1>
-      <p>Discover how Broker Streets can simplify your business finances.</p>
-    </section>
+    <main className="book-demo-page">
+      <DemoHero />
+      <WhatYouWillSee />
+      <Footer />
+    </main>
   );
 }
 

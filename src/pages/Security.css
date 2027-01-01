@@ -1,0 +1,1531 @@
+
+
+/* =========================================
+   BROKER STREETS - SECURITY PAGE
+========================================= */
+
+.security-page {
+  --brand-primary: #1d5ca9;
+  --brand-primary-dark: #164b8b;
+  --brand-secondary: #fdfdfd;
+  --brand-tertiary: #f3f7fc;
+  --brand-text: #17243b;
+  --brand-muted: #68778b;
+  --brand-light: #edf4fc;
+  --brand-border: #e4ebf3;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--brand-secondary);
+  color: var(--brand-text);
+  font-family: "Neue Montreal", Arial, sans-serif;
+}
+
+.security-page *,
+.security-page *::before,
+.security-page *::after {
+  box-sizing: border-box;
+}
+
+.security-page a {
+  text-decoration: none;
+}
+
+.security-page button {
+  font-family: inherit;
+}
+
+.security-page h1,
+.security-page h2,
+.security-page h3,
+.security-page p {
+  font-family: inherit;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.security-hero {
+  min-height: 650px;
+  padding: 90px 9%;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  background: linear-gradient(
+    120deg,
+    #fdfdfd 0%,
+    #edf4fc 55%,
+    #fdfdfd 100%
+  );
+}
+
+.security-hero-bg {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  top: -200px;
+  left: -150px;
+  border-radius: 50%;
+  background: var(--brand-primary);
+  filter: blur(100px);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.security-hero-content {
+  position: relative;
+  z-index: 2;
+  animation: securityFadeUp 0.9s ease both;
+}
+
+.security-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid #dce7f4;
+  border-radius: 30px;
+  background: #fdfdfd;
+  color: var(--brand-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.security-eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--brand-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(29, 92, 169, 0.12);
+}
+
+.security-hero h1 {
+  max-width: 650px;
+  margin: 28px 0 20px;
+  font-size: clamp(43px, 5vw, 68px);
+  font-weight: 750;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  color: var(--brand-text);
+}
+
+.security-hero h1 span {
+  display: block;
+}
+
+.security-hero h1 .security-heading-blue {
+  color: var(--brand-primary);
+}
+
+.security-hero-content > p {
+  max-width: 520px;
+  color: var(--brand-muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.security-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.security-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 23px;
+  color: #fff;
+  background: var(--brand-primary);
+  border-radius: 1px;
+  font-size: 14px;
+  font-weight: 650;
+  transition: all 0.3s ease;
+}
+
+.security-primary-btn:hover {
+  transform: translateY(-4px);
+  background: var(--brand-primary-dark);
+  box-shadow: 0 15px 30px rgba(29, 92, 169, 0.22);
+}
+
+.security-primary-btn span {
+  transition: transform 0.3s ease;
+}
+
+.security-primary-btn:hover span {
+  transform: translate(4px, -3px);
+}
+
+.security-text-link {
+  color: var(--brand-primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.security-text-link span {
+  margin-left: 5px;
+}
+
+.security-trust-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 38px;
+  color: var(--brand-muted);
+  font-size: 12px;
+}
+
+.security-trust-note > span {
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--brand-primary);
+  border-radius: 50%;
+}
+
+/* =========================================
+   HERO SECURITY VISUAL
+========================================= */
+
+.security-visual {
+  min-height: 440px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  animation: securityFadeUp 1s ease 0.2s both;
+}
+
+.security-glow {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: var(--brand-primary);
+  filter: blur(90px);
+  opacity: 0.18;
+}
+
+.security-orbit {
+  position: absolute;
+  border: 1px solid rgba(29, 92, 169, 0.25);
+  border-radius: 50%;
+}
+
+.security-orbit-one {
+  width: 300px;
+  height: 300px;
+  animation: securityRotate 20s linear infinite;
+}
+
+.security-orbit-two {
+  width: 390px;
+  height: 390px;
+  border-style: dashed;
+  opacity: 0.6;
+  animation: securityRotate 30s linear infinite reverse;
+}
+
+.security-main-shield {
+  width: 175px;
+  height: 175px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border-radius: 45px;
+  background: linear-gradient(145deg, #fdfdfd, #edf4fc);
+  box-shadow:
+    0 25px 70px rgba(29, 92, 169, 0.16),
+    inset 0 0 20px #fff;
+  animation: securityShieldFloat 4s ease-in-out infinite;
+}
+
+.security-shield-inner {
+  font-size: 82px;
+  filter: drop-shadow(0 10px 10px rgba(29, 92, 169, 0.18));
+}
+
+.security-float-card {
+  position: absolute;
+  z-index: 4;
+  min-width: 230px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px;
+  border: 1px solid var(--brand-border);
+  border-radius: 13px;
+  background: var(--brand-secondary);
+  box-shadow: 0 15px 40px rgba(29, 92, 169, 0.09);
+}
+
+.security-float-one {
+  top: 65px;
+  right: -15px;
+  animation: securityCardFloat 4s ease-in-out infinite;
+}
+
+.security-float-two {
+  bottom: 55px;
+  left: -15px;
+  animation: securityCardFloat 4s ease-in-out 1s infinite;
+}
+
+.security-float-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--brand-light);
+  font-size: 20px;
+}
+
+.security-float-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.security-float-card strong {
+  font-size: 12px;
+}
+
+.security-float-card small {
+  color: #8491a5;
+  font-size: 10px;
+}
+
+.security-check {
+  margin-left: auto;
+  color: #23a875;
+  font-weight: 800;
+}
+
+.security-floating-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--brand-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(29, 92, 169, 0.4);
+  animation: securityDotPulse 2s ease-in-out infinite;
+}
+
+.dot-one {
+  top: 65px;
+  left: 80px;
+}
+
+.dot-two {
+  bottom: 80px;
+  right: 65px;
+}
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.security-intro {
+  padding: 90px 9%;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.security-section-label {
+  color: var(--brand-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.security-intro h2,
+.security-section-heading h2,
+.security-process-heading h2,
+.security-privacy-content h2 {
+  margin: 18px 0;
+  color: var(--brand-text);
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.security-intro h2 span,
+.security-section-heading h2 span,
+.security-process-heading h2 span,
+.security-privacy-content h2 span {
+  display: block;
+  color: var(--brand-primary);
+}
+
+.security-intro-right p {
+  color: var(--brand-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SECURITY FEATURE CARDS
+========================================= */
+
+.security-features-section {
+  padding: 90px 9%;
+  background: var(--brand-tertiary);
+}
+
+.security-section-heading,
+.security-process-heading,
+.security-faq-heading {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.security-section-heading h2,
+.security-process-heading h2,
+.security-faq-heading h2 {
+  margin: 17px 0;
+}
+
+.security-section-heading p,
+.security-process-heading p,
+.security-faq-heading p {
+  color: var(--brand-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.security-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.security-feature-card {
+  position: relative;
+  overflow: hidden;
+  padding: 30px;
+  min-height: 320px;
+  border: 1px solid var(--brand-border);
+  border-radius: 1px;
+  background: var(--brand-secondary);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  animation: securityFadeUp 0.8s ease both;
+}
+
+.security-feature-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--brand-primary);
+  transition: width 0.4s ease;
+}
+
+.security-feature-card:hover::before {
+  width: 100%;
+}
+
+.security-feature-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--brand-primary);
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.1);
+}
+
+.security-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.security-card-number {
+  color: var(--brand-muted);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.security-card-arrow {
+  color: var(--brand-primary);
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.security-feature-card:hover .security-card-arrow {
+  transform: translate(4px, -4px);
+}
+
+.security-feature-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin: 25px 0 18px;
+  border-radius: 17px;
+  background: var(--brand-light);
+  font-size: 30px;
+  transition: 0.3s ease;
+}
+
+.security-feature-card:hover .security-feature-icon {
+  transform: scale(1.08) rotate(-5deg);
+}
+
+.security-feature-tag {
+  color: var(--brand-primary);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.security-feature-card h3 {
+  margin: 12px 0;
+  color: var(--brand-text);
+  font-size: 20px;
+}
+
+.security-feature-card p {
+  color: var(--brand-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.security-card-line {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  width: 35px;
+  height: 3px;
+  background: var(--brand-primary);
+  transition: width 0.3s ease;
+}
+
+.security-feature-card:hover .security-card-line {
+  width: calc(100% - 60px);
+}
+
+/* =========================================
+   HOW SECURITY WORKS
+========================================= */
+
+.security-process-section {
+  padding: 100px 9%;
+}
+
+.security-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.security-process-card {
+  padding: 28px;
+  border: 1px solid var(--brand-border);
+  border-radius: 1px;
+  background: var(--brand-secondary);
+  transition: 0.35s ease;
+}
+
+.security-process-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--brand-primary);
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.1);
+}
+
+.security-process-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.security-process-top > span {
+  color: var(--brand-primary);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.security-process-top > div {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--brand-light);
+  font-size: 23px;
+}
+
+.security-process-card h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.security-process-card p {
+  color: var(--brand-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PRIVACY SECTION
+========================================= */
+
+.security-privacy-section {
+  padding: 80px 9%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 70px;
+  background: var(--brand-tertiary);
+}
+
+.security-privacy-visual {
+  position: relative;
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+}
+
+.privacy-circle {
+  position: absolute;
+  border: 1px solid rgba(29, 92, 169, 0.25);
+  border-radius: 50%;
+}
+
+.privacy-circle-one {
+  width: 250px;
+  height: 250px;
+  animation: securityRotate 18s linear infinite;
+}
+
+.privacy-circle-two {
+  width: 320px;
+  height: 320px;
+  border-style: dashed;
+  animation: securityRotate 24s linear infinite reverse;
+}
+
+.privacy-center-icon {
+  width: 125px;
+  height: 125px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border-radius: 30px;
+  background: var(--brand-secondary);
+  box-shadow: 0 20px 55px rgba(49, 93, 155, 0.12);
+  font-size: 58px;
+  animation: securityShieldFloat 4s ease-in-out infinite;
+}
+
+.privacy-mini-card {
+  position: absolute;
+  z-index: 3;
+  bottom: 30px;
+  right: 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: var(--brand-secondary);
+  box-shadow: 0 10px 30px rgba(27, 55, 96, 0.1);
+  color: #53647c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.privacy-mini-card span {
+  margin-right: 8px;
+  color: #20a779;
+}
+
+.security-privacy-content h2 {
+  font-size: clamp(30px, 4vw, 43px);
+}
+
+.security-privacy-content > p {
+  color: var(--brand-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.security-privacy-points {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.security-privacy-points div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #42546e;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.security-privacy-points div span {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f5ed;
+  color: #20966b;
+}
+
+/* =========================================
+   SECURITY FAQ
+========================================= */
+
+.security-faq-section {
+  max-width: 950px;
+  padding: 100px 25px;
+  margin: auto;
+}
+
+.security-faq-list {
+  display: grid;
+  gap: 13px;
+}
+
+.security-faq-item {
+  overflow: hidden;
+  border: 1px solid var(--brand-border);
+  border-radius: 12px;
+  background: var(--brand-secondary);
+  transition: 0.3s ease;
+}
+
+.security-faq-item:hover,
+.security-faq-item.active {
+  border-color: var(--brand-primary);
+  box-shadow: 0 10px 30px rgba(27, 55, 96, 0.08);
+}
+
+.security-faq-question {
+  width: 100%;
+  padding: 21px 23px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border: none;
+  background: transparent;
+  color: var(--brand-text);
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.security-faq-question:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: -4px;
+}
+
+.security-faq-icon {
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--brand-light);
+  color: var(--brand-primary);
+  font-size: 21px;
+  transition: 0.3s ease;
+}
+
+.security-faq-item.active .security-faq-icon {
+  color: white;
+  background: var(--brand-primary);
+}
+
+.security-faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
+.security-faq-answer p {
+  overflow: hidden;
+  margin: 0;
+  padding: 0 23px;
+  color: var(--brand-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.security-faq-answer.show {
+  grid-template-rows: 1fr;
+}
+
+.security-faq-answer.show p {
+  padding-bottom: 22px;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.security-cta {
+  position: relative;
+  overflow: hidden;
+  margin: 0 9% 90px;
+  padding: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  border-radius: 1px;
+  background: linear-gradient(
+    120deg,
+    #164b8b,
+    #1d5ca9
+  );
+  color: white;
+}
+
+.security-cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.security-cta-content > span {
+  color: #9fc4ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.security-cta h2 {
+  max-width: 570px;
+  margin: 18px 0;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+}
+
+.security-cta p {
+  max-width: 520px;
+  color: #c1d1e9;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.security-cta-btn {
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+  margin-top: 18px;
+  padding: 14px 23px;
+  border-radius: 6px;
+  background: var(--brand-secondary);
+  color: var(--brand-primary);
+  font-size: 13px;
+  font-weight: 750;
+  transition: 0.3s ease;
+}
+
+.security-cta-btn:hover {
+  background: var(--brand-light);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+
+.security-cta-decoration {
+  position: relative;
+  z-index: 1;
+  padding-right: 30px;
+  font-size: 130px;
+  opacity: 0.8;
+  animation: securityShieldFloat 4s ease-in-out infinite;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes securityFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes securityRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes securityShieldFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-13px);
+  }
+}
+
+@keyframes securityCardFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes securityDotPulse {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .security-hero {
+    padding: 80px 6%;
+    grid-template-columns: 1fr 0.9fr;
+  }
+
+  .security-feature-grid {
+    gap: 15px;
+  }
+
+  .security-feature-card {
+    padding: 23px;
+  }
+
+  .security-intro,
+  .security-privacy-section {
+    padding-left: 6%;
+    padding-right: 6%;
+    gap: 35px;
+  }
+
+  .security-cta {
+    margin-left: 6%;
+    margin-right: 6%;
+  }
+
+  .security-float-card {
+    min-width: 205px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+  .security-hero {
+    padding: 70px 6% 30px;
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .security-hero-content > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .security-hero-actions {
+    justify-content: center;
+  }
+
+  .security-trust-note {
+    justify-content: center;
+  }
+
+  .security-visual {
+    min-height: 400px;
+  }
+
+  .security-orbit-one {
+    width: 250px;
+    height: 250px;
+  }
+
+  .security-orbit-two {
+    width: 320px;
+    height: 320px;
+  }
+
+  .security-float-one {
+    right: 0;
+    top: 45px;
+  }
+
+  .security-float-two {
+    left: 0;
+    bottom: 35px;
+  }
+
+  .security-intro {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 65px 6%;
+  }
+
+  .security-feature-grid,
+  .security-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .security-features-section,
+  .security-process-section {
+    padding: 70px 6%;
+  }
+
+  .security-privacy-section {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+  }
+
+  .security-privacy-visual {
+    min-height: 320px;
+  }
+
+  .security-cta {
+    margin: 0 6% 60px;
+    padding: 40px 28px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .security-cta-decoration {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: 95px;
+    opacity: 0.2;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .security-hero h1 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+  }
+
+  .security-eyebrow {
+    font-size: 9px;
+  }
+
+  .security-float-card {
+    min-width: 190px;
+    padding: 11px;
+  }
+
+  .security-float-one {
+    right: -5px;
+  }
+
+  .security-float-two {
+    left: -5px;
+  }
+
+  .security-main-shield {
+    width: 135px;
+    height: 135px;
+    border-radius: 32px;
+  }
+
+  .security-shield-inner {
+    font-size: 65px;
+  }
+
+  .security-faq-section {
+    padding: 70px 18px;
+  }
+
+  .security-faq-question {
+    padding: 18px;
+    font-size: 13px;
+  }
+
+  .security-cta h2 {
+    font-size: 31px;
+  }
+
+  .privacy-circle-one {
+    width: 220px;
+    height: 220px;
+  }
+
+  .privacy-circle-two {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+
+
+.security-page {
+  --brand-primary: #1d5ca9;
+  --brand-secondary: #fdfdfd;
+  --brand-tertiary: #f3f7fc;
+  --brand-text: #17243b;
+  --brand-muted: #68778b;
+  --brand-light: #edf4fc;
+  --brand-border: #e4ebf3;
+
+  font-family: "Neue Montreal", Arial, sans-serif;
+  background: var(--brand-secondary);
+  color: var(--brand-text);
+}
+
+.security-page * {
+  box-sizing: border-box;
+}
+
+.security-page button,
+.security-page input {
+  font-family: inherit;
+}
+
+/* =========================================
+   HERO BRAND COLORS
+========================================= */
+
+.security-hero {
+  background: linear-gradient(
+    120deg,
+    #fdfdfd 0%,
+    #edf4fc 55%,
+    #fdfdfd 100%
+  );
+}
+
+.security-hero-bg {
+  background: #1d5ca9;
+  opacity: 0.12;
+}
+
+.security-eyebrow {
+  background: #fdfdfd;
+  border: 1px solid #dce7f4;
+  color: #1d5ca9;
+}
+
+.security-eyebrow-dot {
+  background: #1d5ca9;
+  box-shadow: 0 0 0 5px rgba(29, 92, 169, 0.12);
+}
+
+.security-hero h1,
+.security-intro h2,
+.security-section-heading h2,
+.security-process-heading h2,
+.security-privacy-content h2 {
+  color: #17243b;
+  letter-spacing: -1.2px;
+}
+
+.security-hero h1 .security-heading-blue,
+.security-intro h2 span,
+.security-section-heading h2 span,
+.security-process-heading h2 span,
+.security-privacy-content h2 span {
+  color: #1d5ca9;
+}
+
+/* 
+   BUTTONS
+ */
+
+.security-primary-btn {
+  background: #1d5ca9;
+  color: #fdfdfd;
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+
+.security-primary-btn:hover {
+  background: #164b8b;
+  box-shadow: 0 15px 30px rgba(29, 92, 169, 0.22);
+}
+
+.security-text-link {
+  color: #1d5ca9;
+}
+
+.security-cta-btn {
+  background: #fdfdfd;
+  color: #1d5ca9;
+  border-radius: 1px;
+}
+
+/* =========================================
+   SECURITY VISUAL
+========================================= */
+
+.security-glow {
+  background: #1d5ca9;
+  opacity: 0.18;
+}
+
+.security-orbit {
+  border-color: rgba(29, 92, 169, 0.25);
+}
+
+.security-main-shield {
+  background: linear-gradient(145deg, #fdfdfd, #edf4fc);
+  box-shadow: 0 25px 70px rgba(29, 92, 169, 0.16);
+}
+
+.security-float-card {
+  background: #fdfdfd;
+  border-color: #e4ebf3;
+  box-shadow: 0 15px 40px rgba(29, 92, 169, 0.09);
+}
+
+.security-float-icon {
+  background: #edf4fc;
+}
+
+.security-floating-dot {
+  background: #1d5ca9;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.security-features-section {
+  background: #f3f7fc;
+}
+
+.security-feature-card {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 1px;
+  box-shadow: none;
+}
+
+.security-feature-card:hover {
+  border-color: #1d5ca9;
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.10);
+  transform: translateY(-8px);
+}
+
+.security-feature-card::before,
+.security-card-line {
+  background: #1d5ca9;
+}
+
+.security-feature-icon {
+  background: #edf4fc;
+}
+
+.security-feature-tag,
+.security-card-arrow {
+  color: #1d5ca9;
+}
+
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.security-process-card {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 1px;
+  box-shadow: none;
+}
+
+.security-process-card:hover {
+  border-color: #1d5ca9;
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.10);
+}
+
+.security-process-top > span {
+  color: #1d5ca9;
+}
+
+.security-process-top > div {
+  background: #edf4fc;
+}
+
+/* =========================================
+   PRIVACY SECTION
+========================================= */
+
+.security-privacy-section {
+  background: #f3f7fc;
+}
+
+.privacy-circle {
+  border-color: rgba(29, 92, 169, 0.25);
+}
+
+.privacy-center-icon {
+  background: #fdfdfd;
+  box-shadow: 0 20px 55px rgba(29, 92, 169, 0.12);
+}
+
+.security-privacy-content > p {
+  color: #68778b;
+}
+
+/* =========================================
+   FAQ SECTION
+========================================= */
+
+.security-faq-item {
+  background: #fdfdfd;
+  border: 1px solid #e4ebf3;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.security-faq-item:hover,
+.security-faq-item.active {
+  border-color: #1d5ca9;
+  box-shadow: 0 10px 30px rgba(29, 92, 169, 0.08);
+}
+
+.security-faq-question {
+  color: #17243b;
+}
+
+.security-faq-icon {
+  background: #edf4fc;
+  color: #1d5ca9;
+}
+
+.security-faq-item.active .security-faq-icon {
+  background: #1d5ca9;
+  color: #fdfdfd;
+}
+
+.security-faq-answer p {
+  color: #68778b;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.security-cta {
+  background: linear-gradient(
+    120deg,
+    #164b8b,
+    #1d5ca9
+  );
+  border-radius: 16px;
+}
+
+.security-cta-btn:hover {
+  background: #edf4fc;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+.security-page h1,
+.security-page h2,
+.security-page h3,
+.security-page p,
+.security-page a,
+.security-page button {
+  font-family: "Neue Montreal", Arial, sans-serif;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .security-page *,
+  .security-page *::before,
+  .security-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* =========================================
+   MODERN ANIMATIONS AND EFFECTS
+   Paste at the very end of Security.css
+========================================= */
+
+/* Needed for scroll animations: "hidden" blocks them, "clip" does not */
+.security-page { overflow: clip; }
+
+/* Hero headline, line by line */
+.security-hero h1 span { animation: secRise 0.8s ease 0.25s both; }
+.security-hero h1 .security-heading-blue { animation-delay: 0.45s; }
+
+/* Shield pulse rings */
+.security-main-shield::before,
+.security-main-shield::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid #1d5ca9;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  animation: secPulse 3.2s ease-out infinite;
+}
+.security-main-shield::after { animation-delay: 1.6s; }
+
+.security-check,
+.security-trust-note > span {
+  animation: secPop 0.5s cubic-bezier(0.3, 1.8, 0.5, 1) 1.2s both;
+}
+
+/* Button shine */
+.security-primary-btn,
+.security-cta-btn {
+  position: relative;
+  overflow: hidden;
+}
+.security-primary-btn::after,
+.security-cta-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -60%;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(150, 190, 240, 0.45), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+.security-primary-btn:hover::after,
+.security-cta-btn:hover::after { left: 130%; }
+
+/* Cursor spotlight on cards */
+.security-page .security-feature-card:hover,
+.security-page .security-process-card:hover {
+  background-image: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(29, 92, 169, 0.1),
+    transparent 70%
+  );
+}
+
+.security-process-top > div { transition: translate 0.3s ease, rotate 0.3s ease; }
+.security-process-card:hover .security-process-top > div {
+  translate: 0 -5px;
+  rotate: -8deg;
+}
+
+/* CTA light sweep */
+.security-cta::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -40%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgba(253, 253, 253, 0.12), transparent);
+  pointer-events: none;
+  animation: secSweep 6s ease-in-out infinite;
+}
+
+/* Scroll effects (supporting browsers; others show content normally) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .security-intro-left,
+    .security-intro-right,
+    .security-section-heading,
+    .security-process-heading,
+    .security-faq-heading,
+    .security-faq-item,
+    .security-privacy-visual,
+    .security-privacy-content,
+    .security-page .security-feature-card,
+    .security-process-card,
+    .security-cta {
+      animation: secRise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+
+    /* Stagger side-by-side cards */
+    .security-page article:nth-child(2):not(.security-faq-item) {
+      animation-range: entry 10% entry 70%;
+    }
+    .security-page article:nth-child(3):not(.security-faq-item) {
+      animation-range: entry 20% entry 80%;
+    }
+  }
+}
+
+@keyframes secRise {
+  from { opacity: 0; translate: 0 36px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes secPop {
+  from { opacity: 0; scale: 0.4; }
+  to { opacity: 1; scale: 1; }
+}
+@keyframes secPulse {
+  from { opacity: 0.5; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.55); }
+}
+@keyframes secSweep {
+  0%, 55% { left: -40%; }
+  100% { left: 120%; }
+}
+@keyframes secProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .security-hero h1 span { animation-delay: 0s !important; }
+  .security-main-shield::before,
+  .security-main-shield::after,
+  .security-cta::after { display: none; }
+}

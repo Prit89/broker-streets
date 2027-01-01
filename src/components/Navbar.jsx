@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
-import logo from "../assets/transparent-logo-1.png";
+import logo from "../assets/BS1.png";
 import "./Navbar.css";
 
 function Navbar() {
@@ -25,16 +25,14 @@ function Navbar() {
 
       {/* MOBILE MENU BUTTON */}
       <button
-        className={`menu-toggle ${menuOpen ? "open" : ""}`}
-        onClick={() => {
-          setMenuOpen(!menuOpen);
-          setDropdownOpen(false);
-        }}
-        aria-label="Toggle navigation"
-        aria-expanded={menuOpen}
-      >
-        {menuOpen ? "✕" : "☰"}
-      </button>
+          type="button"
+          className="menu-toggle"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? "✕" : "☰"}
+        </button>
 
       {/* NAVIGATION */}
       <nav className={`nav-links ${menuOpen ? "show" : ""}`}>
@@ -51,51 +49,11 @@ function Navbar() {
         </NavLink>
 
         <NavLink to="/about" className={navClass} onClick={closeMenus}>
-          About Us
-        </NavLink>
-
-        <NavLink to="/contact" className={navClass} onClick={closeMenus}>
-          Contact
+          About
         </NavLink>
 
         {/* MORE DROPDOWN */}
-        <div className={`dropdown ${dropdownOpen ? "dropdown-open" : ""}`}>
-          <button
-            className="dropdown-btn"
-            onClick={() => setDropdownOpen(!dropdownOpen)}
-            aria-expanded={dropdownOpen}
-          >
-            More
-            <span className="dropdown-arrow">
-              {dropdownOpen ? "⌃" : "⌄"}
-            </span>
-          </button>
-
-          {dropdownOpen && (
-            <div className="dropdown-menu">
-              <NavLink to="/how-it-works" className={navClass} onClick={closeMenus}>
-                How It Works
-              </NavLink>
-
-              <NavLink to="/industries" className={navClass} onClick={closeMenus}>
-                Industries We Serve
-              </NavLink>
-
-              <NavLink to="/security" className={navClass} onClick={closeMenus}>
-                Security & Data Protection
-              </NavLink>
-
-              <NavLink to="/faq" className={navClass} onClick={closeMenus}>
-                FAQ
-              </NavLink>
-
-              <NavLink to="/custom-solution" className={navClass} onClick={closeMenus}>
-                Custom Solutions
-              </NavLink>
-            </div>
-          )}
-        </div>
-
+        
         {/* DEMO BUTTON */}
         <NavLink to="/demo" className="nav-cta" onClick={closeMenus}>
           Book a Demo <span>↗</span>
@@ -104,5 +62,6 @@ function Navbar() {
     </header>
   );
 }
+
 
 export default Navbar;

@@ -1,0 +1,148 @@
+
+.bs-showcase {
+  padding: 65px 6%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: center;
+  background: #f4f8fd;
+}
+
+.bs-showcase-content h2 {
+  margin: 22px 0;
+  font-size: clamp(38px, 4vw, 53px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+}
+
+.bs-showcase-content h2 span {
+  color: #1d5ca9;
+}
+
+.bs-showcase-content > p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.bs-showcase-points {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 28px 0;
+}
+
+.bs-showcase-points div {
+  color: #52647a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.bs-showcase-points span {
+  margin-right: 10px;
+  color: #1d5ca9;
+}
+
+.bs-showcase-visual {
+  padding: 15px;
+  border: 1px solid #dfe8f2;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.bs-showcase-card {
+  padding: 25px;
+  border: 1px solid #e4eaf1;
+  border-radius: 1px;
+  background: white;
+  box-shadow: 0 20px 50px rgba(30, 60, 100, 0.08);
+}
+
+.bs-showcase-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.bs-showcase-header > div > span {
+  color: #1d5ca9;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.bs-showcase-header h3 {
+  margin: 8px 0 0;
+  font-size: 21px;
+}
+
+.bs-showcase-mark {
+  color: #1d5ca9;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.bs-showcase-feature {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 5px;
+  border-bottom: 1px solid #edf0f4;
+  transition: padding 0.3s ease, background 0.3s ease;
+}
+
+.bs-showcase-feature:hover {
+  padding-left: 12px;
+  background: #f8faff;
+}
+
+.bs-showcase-feature-icon {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: #eff5fd;
+  color: #1d5ca9;
+  font-size: 18px;
+}
+
+.bs-showcase-feature > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.bs-showcase-feature strong {
+  font-size: 12px;
+}
+
+.bs-showcase-feature small {
+  color: #8a97a6;
+  font-size: 10px;
+}
+
+.bs-showcase-arrow {
+  margin-left: auto;
+  color: #1d5ca9;
+}
+
+@media (max-width: 900px) {
+  .bs-showcase {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+}
+
+@media (max-width: 550px) {
+  .bs-showcase {
+    padding: 75px 22px;
+  }
+
+  .bs-showcase-card {
+    padding: 15px;
+  }
+}

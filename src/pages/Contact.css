@@ -1,0 +1,609 @@
+.bs-contact {
+  width: 100%;
+  overflow: hidden;
+  background: #fdfdfd;
+  color: #172b45;
+  font-family: "Neue Montreal", Arial, sans-serif;
+}
+
+.bs-contact * {
+  box-sizing: border-box;
+}
+
+.bs-contact-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.bs-contact a {
+  text-decoration: none;
+}
+
+/* =========================================
+   COMMON ELEMENTS
+========================================= */
+
+.bs-contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #1d5ca9;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.bs-contact-eyebrow::before {
+  content: "";
+  width: 25px;
+  height: 1px;
+  background: #1d5ca9;
+}
+
+.bs-contact-btn,
+.bs-contact-bottom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  min-height: 53px;
+  padding: 0 25px;
+  background: #1d5ca9;
+  color: #ffffff;
+  border: 1px solid #1d5ca9;
+  border-radius: 1px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.bs-contact-btn span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.bs-contact-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+.bs-contact-btn:hover,
+.bs-contact-bottom-btn:hover {
+  background: #16477f;
+  border-color: #16477f;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.bs-contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  padding: 45px 0;
+  background:
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(29, 92, 169, 0.10),
+      transparent 28%
+    ),
+    linear-gradient(120deg, #f4f7fb 0%, #edf3fa 100%);
+}
+
+.bs-contact-hero::before {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  right: -130px;
+  top: -190px;
+  border: 1px solid rgba(29, 92, 169, 0.10);
+  border-radius: 50%;
+}
+
+.bs-contact-hero::after {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  right: -70px;
+  top: -130px;
+  border: 1px solid rgba(29, 92, 169, 0.10);
+  border-radius: 50%;
+}
+
+.bs-contact-hero .bs-contact-container {
+  position: relative;
+  z-index: 2;
+}
+
+.bs-contact-hero h1 {
+  max-width: 800px;
+  font-size: clamp(52px, 6.5vw, 82px);
+  line-height: 1.04;
+  letter-spacing: -4px;
+  font-weight: 500;
+  margin: 0 0 28px;
+}
+
+.bs-contact-hero h1 span {
+  color: #1d5ca9;
+}
+
+.bs-contact-hero > .bs-contact-container > p {
+  max-width: 590px;
+  color: #68788c;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.bs-contact-hero-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Hero Decoration */
+
+.bs-contact-hero-decoration {
+  position: absolute;
+  right: 9%;
+  bottom: 95px;
+  width: 310px;
+  height: 200px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.bs-contact-decoration-card {
+  position: absolute;
+  top: 15px;
+  right: 0;
+  width: 295px;
+  min-height: 110px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #dfe7f0;
+  border-radius: 1px;
+  box-shadow: 0 20px 55px rgba(23, 43, 69, 0.09);
+}
+
+.bs-decoration-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #edf4fc;
+  color: #1d5ca9;
+  font-size: 30px;
+}
+
+.bs-contact-decoration-card strong {
+  display: block;
+  color: #172b45;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.bs-contact-decoration-card p {
+  color: #8491a3;
+  font-size: 12px;
+  margin: 0;
+}
+
+.bs-decoration-line {
+  position: absolute;
+  right: 50px;
+  bottom: -35px;
+  width: 1px;
+  height: 65px;
+  background: #1d5ca9;
+  opacity: 0.5;
+}
+
+.bs-decoration-circle {
+  position: absolute;
+  right: 42px;
+  bottom: -48px;
+  width: 17px;
+  height: 17px;
+  border: 1px solid #1d5ca9;
+  border-radius: 50%;
+  background: #edf3fa;
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.bs-contact-details {
+  position: relative;
+  padding: 45px 0 45px;
+  background: #fdfdfd;
+}
+
+.bs-contact-section-heading {
+  max-width: 700px;
+  margin-bottom: 58px;
+}
+
+.bs-contact-section-heading h2 {
+  color: #172b45;
+  font-size: clamp(36px, 4.5vw, 52px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+}
+
+.bs-contact-section-heading p {
+  max-width: 590px;
+  color: #788698;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* =========================================
+   CONTACT CARDS
+========================================= */
+
+.bs-contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.bs-contact-info-card {
+  position: relative;
+  min-height: 320px;
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #ffffff;
+  border: 1px solid #e4eaf1;
+  border-radius: 1px;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.bs-contact-info-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #1d5ca9;
+  transition: width 0.35s ease;
+}
+
+.bs-contact-info-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(29, 92, 169, 0.4);
+  box-shadow: 0 20px 45px rgba(29, 92, 169, 0.09);
+}
+
+.bs-contact-info-card:hover::before {
+  width: 100%;
+}
+
+/* Card Icons */
+
+.bs-info-icon {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf4fc;
+  color: #1d5ca9;
+  border: 1px solid #dce9f8;
+  border-radius: 1px;
+  font-size: 26px;
+  margin-bottom: 27px;
+  transition: all 0.3s ease;
+}
+
+.bs-contact-info-card:hover .bs-info-icon {
+  background: #1d5ca9;
+  color: #ffffff;
+  border-color: #1d5ca9;
+  transform: translateY(-3px);
+}
+
+.bs-contact-info-card > span {
+  display: block;
+  color: #1d5ca9;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.bs-contact-info-card h3 {
+  color: #172b45;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  margin: 0 0 13px;
+}
+
+.bs-contact-info-card p {
+  color: #788698;
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0 0 25px;
+}
+
+.bs-contact-info-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #1d5ca9;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: auto;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.bs-contact-info-card a:hover {
+  color: #15477f;
+  gap: 12px;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.bs-contact-bottom {
+  position: relative;
+  overflow: hidden;
+  padding: 45px 0;
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(55, 117, 190, 0.24),
+      transparent 30%
+    ),
+    #142b47;
+  color: #ffffff;
+}
+
+.bs-contact-bottom::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  right: -130px;
+  bottom: -260px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.bs-contact-bottom::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -70px;
+  bottom: -200px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.bs-contact-bottom .bs-contact-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+.bs-contact-bottom .bs-contact-eyebrow {
+  color: #9fc5ef;
+  margin-bottom: 20px;
+}
+
+.bs-contact-bottom .bs-contact-eyebrow::before {
+  background: #9fc5ef;
+}
+
+.bs-contact-bottom h2 {
+  max-width: 670px;
+  color: #ffffff;
+  font-size: clamp(34px, 4.5vw, 49px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  font-weight: 500;
+  margin: 0 0 18px;
+}
+
+.bs-contact-bottom p {
+  color: #b7c5d6;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.bs-contact-bottom-btn {
+  flex-shrink: 0;
+  min-height: 55px;
+  padding: 0 27px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .bs-contact-hero-decoration {
+    right: 3%;
+    transform: scale(0.85);
+    transform-origin: right bottom;
+  }
+
+  .bs-contact-hero h1 {
+    max-width: 650px;
+    font-size: 65px;
+  }
+
+  .bs-contact-info-grid {
+    gap: 15px;
+  }
+
+  .bs-contact-info-card {
+    padding: 28px 22px;
+  }
+
+  .bs-contact-bottom .bs-contact-container {
+    gap: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .bs-contact-container {
+    padding: 0 22px;
+  }
+
+  .bs-contact-hero {
+    min-height: auto;
+    padding: 90px 0;
+  }
+
+  .bs-contact-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .bs-contact-hero > .bs-contact-container > p {
+    font-size: 14px;
+  }
+
+  .bs-contact-hero-decoration {
+    display: none;
+  }
+
+  .bs-contact-details {
+    padding: 80px 0;
+  }
+
+  .bs-contact-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .bs-contact-section-heading h2 {
+    font-size: 37px;
+  }
+
+  .bs-contact-info-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .bs-contact-info-card {
+    min-height: 275px;
+    padding: 30px;
+  }
+
+  .bs-contact-bottom {
+    padding: 75px 0;
+  }
+
+  .bs-contact-bottom .bs-contact-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .bs-contact-bottom h2 {
+    font-size: 37px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .bs-contact-container {
+    padding: 0 18px;
+  }
+
+  .bs-contact-hero {
+    padding: 75px 0;
+  }
+
+  .bs-contact-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .bs-contact-hero > .bs-contact-container > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .bs-contact-btn {
+    width: 100%;
+  }
+
+  .bs-contact-section-heading h2 {
+    font-size: 32px;
+  }
+
+  .bs-contact-info-card {
+    min-height: 265px;
+    padding: 26px 23px;
+  }
+
+  .bs-contact-bottom h2 {
+    font-size: 32px;
+  }
+
+  .bs-contact-bottom-btn {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.bs-contact a:focus-visible {
+  outline: 2px solid #1d5ca9;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bs-contact *,
+  .bs-contact *::before,
+  .bs-contact *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
