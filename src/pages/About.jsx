@@ -166,7 +166,7 @@ function About() {
           Book a Demo ↗
         </Link>
       </section>
-      <Footer/>   
+      <Footer />   
 
     </main>
   );
