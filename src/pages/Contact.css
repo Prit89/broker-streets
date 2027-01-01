@@ -87,7 +87,7 @@
   min-height: 590px;
   display: flex;
   align-items: center;
-  padding: 105px 0;
+  padding: 45px 0;
   background:
     radial-gradient(
       circle at 85% 30%,
@@ -232,7 +232,7 @@
 
 .bs-contact-details {
   position: relative;
-  padding: 115px 0 125px;
+  padding: 45px 0 45px;
   background: #fdfdfd;
 }
 
@@ -378,7 +378,7 @@
 .bs-contact-bottom {
   position: relative;
   overflow: hidden;
-  padding: 95px 0;
+  padding: 45px 0;
   background:
     radial-gradient(
       circle at 90% 20%,

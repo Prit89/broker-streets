@@ -100,7 +100,7 @@
   align-items: center;
   gap: 22px;
   padding: 16px 22px;
-  border-radius: 7px;
+  border-radius: 1px;
   background: var(--custom-blue);
   color: white;
   text-decoration: none;
@@ -205,7 +205,7 @@
   position: relative;
   z-index: 2;
   border: 1px solid #e4ebf5;
-  border-radius: 17px;
+  border-radius: 1px;
   background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 25px 75px #173a6b1c;
   text-align: center;
@@ -396,7 +396,7 @@
   display: flex;
   flex-direction: column;
   border: 1px solid #e7edf5;
-  border-radius: 12px;
+  border-radius: 1px;
   background: #fff;
   transition: 0.35s ease;
 }
@@ -549,7 +549,7 @@
   align-items: center;
   gap: 55px;
   border: 1px solid #e7edf7;
-  border-radius: 17px;
+  border-radius: 1px;
   background: linear-gradient(125deg, #eff5ff, #f8faff);
 }
 
@@ -596,7 +596,7 @@
 .satisfaction-card {
   padding: 35px;
   border: 1px solid #e4ebf5;
-  border-radius: 12px;
+  border-radius: 1px;
   background: white;
   box-shadow: 0 20px 50px #1b37600d;
   transition: 0.3s;
@@ -666,7 +666,7 @@
   padding: 85px 25px;
   overflow: hidden;
   position: relative;
-  border-radius: 16px;
+  border-radius: 1px;
   background: #17375f;
   color: white;
   text-align: center;
@@ -709,7 +709,7 @@
   gap: 25px;
   margin-top: 25px;
   padding: 16px 24px;
-  border-radius: 7px;
+  border-radius: 1px;
   background: white;
   color: #17375f;
   text-decoration: none;
