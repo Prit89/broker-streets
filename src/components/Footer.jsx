@@ -67,9 +67,7 @@ function Footer() {
             <Link to="/contact" className="bs-footer-secondary">
               Contact Us
             </Link>
-            <Link to="/custom-solutions" className="bs-footer-secondary">
-              Custom Solutions
-            </Link>
+
           </div>
         </div>
 

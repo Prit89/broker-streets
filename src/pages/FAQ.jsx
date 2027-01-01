@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./FAQ.css";
-
+import Footer from "../components/Footer";
 const faqCategories = [
   {
     name: "PAYMENT",
@@ -211,9 +211,12 @@ function FAQ() {
           Contact Our Team ↗
         </Link>
       </section>
+      <Footer />
 
     </main>
+    
   );
+  
 }
 
 export default FAQ;

@@ -1,0 +1,262 @@
+
+/* =====================================
+   WHAT YOU'LL SEE - DEMO SECTION
+===================================== */
+
+.demo-preview-section {
+  width: 100%;
+  padding: 50px 6%;
+  background: #f6f8fb;
+  color: #172b45;
+  font-family: "Neue Montreal", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.demo-preview-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.demo-preview-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.demo-preview-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #1d5ca9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.demo-preview-heading h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -1.8px;
+  color: #172b45;
+}
+
+.demo-preview-heading h2 span {
+  color: #1d5ca9;
+}
+
+.demo-preview-heading p {
+  max-width: 650px;
+  margin: 20px auto 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #68778a;
+}
+
+/* =====================================
+   FEATURE GRID
+===================================== */
+
+.demo-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* =====================================
+   FEATURE CARD
+===================================== */
+
+.demo-preview-card {
+  position: relative;
+  min-height: 225px;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e5eaf1;
+  border-radius: 1px;
+  transition: transform 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.demo-preview-card:hover {
+  transform: translateY(-6px);
+  border-color: #b8cee9;
+  box-shadow: 0 14px 35px rgba(29, 92, 169, 0.09);
+}
+
+.demo-preview-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.demo-preview-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf4fc;
+  border-radius: 1px;
+  font-size: 23px;
+}
+
+.demo-preview-number {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9aa8b9;
+  letter-spacing: 1px;
+}
+
+.demo-preview-card h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  color: #172b45;
+}
+
+.demo-preview-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #718096;
+}
+
+.demo-preview-card-line {
+  width: 35px;
+  height: 2px;
+  margin-top: 22px;
+  background: #1d5ca9;
+  transition: width 0.3s ease;
+}
+
+.demo-preview-card:hover .demo-preview-card-line {
+  width: 65px;
+}
+
+/* =====================================
+   BOTTOM CTA
+===================================== */
+
+.demo-preview-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 55px;
+  padding: 35px 40px;
+  background: #172b45;
+  border-radius: 1px;
+}
+
+.demo-preview-bottom h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.demo-preview-bottom p {
+  margin: 0;
+  color: #c3cfdd;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.demo-preview-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-shrink: 0;
+  padding: 15px 22px;
+  background: #1d5ca9;
+  border: 1px solid #1d5ca9;
+  border-radius: 1px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.demo-preview-button:hover {
+  background: #164982;
+  border-color: #164982;
+}
+
+.demo-preview-button span {
+  font-size: 18px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 992px) {
+  .demo-preview-section {
+    padding: 80px 5%;
+  }
+
+  .demo-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .demo-preview-bottom {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .demo-preview-section {
+    padding: 65px 5%;
+  }
+
+  .demo-preview-heading {
+    margin-bottom: 35px;
+  }
+
+  .demo-preview-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .demo-preview-heading p {
+    font-size: 14px;
+  }
+
+  .demo-preview-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .demo-preview-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .demo-preview-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 27px 23px;
+    gap: 22px;
+    margin-top: 35px;
+  }
+
+  .demo-preview-bottom h3 {
+    font-size: 21px;
+  }
+
+  .demo-preview-button {
+    width: 100%;
+  }
+}
