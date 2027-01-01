@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import "./Security.css";
+import Footer from "../components/Footer";
 
 const securityFeatures = [
   {
@@ -390,9 +391,12 @@ function Security() {
           🛡️
         </div>
       </section>
+      <Footer />
     </main>
+    
   );
 }
+
 
 export default Security;
 

@@ -42,9 +42,9 @@
   line-height: 1.8;
 }
 
-/* =========================================
+/* 
    PROCESS GRID
-========================================= */
+*/
 
 .bs-process-grid {
   display: grid;
@@ -53,9 +53,9 @@
   margin-top: 70px;
 }
 
-/* =========================================
+/* 
    PROCESS CARDS
-========================================= */
+*/
 
 .bs-process-card {
   position: relative;
@@ -65,7 +65,7 @@
 
   background: #ffffff;
   border: 1px solid #e5ebf2;
-  border-radius: 7px;
+  border-radius: 0px;
 
   opacity: 1;
   visibility: visible;
@@ -216,9 +216,9 @@
   }
 }
 
-/* =========================================
+/* 
    MOBILE RESPONSIVE
-========================================= */
+ */
 
 @media (max-width: 750px) {
   .bs-process {

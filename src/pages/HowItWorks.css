@@ -423,7 +423,7 @@
   padding: 22px;
   background: #f5f8fc;
   border: 1px solid #e5ebf2;
-  border-radius: 8px;
+  border-radius: 1px;
 }
 
 .bs-how-visual-top {
@@ -510,7 +510,7 @@
   padding: 27px;
   background: #fff;
   border: 1px solid #e4eaf1;
-  border-radius: 7px;
+  border-radius: 1px;
   transition: 0.25s ease;
 }
 

@@ -12,8 +12,6 @@
   transform: translateY(0);
 }
 
-.bs-module-card,
-.bs-process-card,
 .bs-benefit-item {
   transition-delay: var(--reveal-delay, 0ms);
 }

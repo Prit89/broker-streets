@@ -1,7 +1,7 @@
 
-/* =========================================
+/* 
    MODULES SECTION
-========================================= */
+*/
 
 .bs-modules {
   width: 100%;
@@ -53,9 +53,9 @@
   gap: 18px;
 }
 
-/* =========================================
+/* 
    MODULE CARDS
-========================================= */
+*/
 
 .bs-module-card {
   display: flex;
@@ -65,10 +65,8 @@
   min-height: 355px;
 
   border: 1px solid #e5ebf2;
-  border-radius: 7px;
-
+  border-radius: 0px;
   background: #fff;
-
   opacity: 1;
   visibility: visible;
 

@@ -55,7 +55,7 @@
   padding: 28px;
   background: #f8fafc;
   border: 1px solid #e8edf3;
-  border-radius: 8px;
+  border-radius: 1px;
   overflow: hidden;
   transition:
     transform 0.35s ease,

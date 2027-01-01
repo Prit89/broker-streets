@@ -48,8 +48,8 @@ function Navbar() {
           Pricing
         </NavLink>
 
-        <NavLink to="/contact" className={navClass} onClick={closeMenus}>
-          Contact
+        <NavLink to="/about" className={navClass} onClick={closeMenus}>
+          About
         </NavLink>
 
         {/* MORE DROPDOWN */}

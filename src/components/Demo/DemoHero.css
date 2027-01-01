@@ -1,0 +1,482 @@
+
+/* =====================================
+   DEMO HERO SECTION
+===================================== */
+
+.demo-hero {
+  width: 100%;
+  padding: 95px 7% 85px;
+  background: #fdfdfd;
+  color: #172b45;
+  font-family: "Neue Montreal", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.demo-hero * {
+  box-sizing: border-box;
+}
+
+.demo-hero-container {
+  max-width: 1450px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 85px;
+}
+
+/* =====================================
+   LEFT CONTENT
+===================================== */
+
+.demo-hero-content {
+  max-width: 680px;
+}
+
+.demo-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border: 1px solid #e5e9ef;
+  border-radius: 7px;
+  background: #fff;
+  color: #172b45;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 27px;
+}
+
+.demo-hero-content h1 {
+  font-size: clamp(48px, 5.1vw, 76px);
+  line-height: 0.99;
+  letter-spacing: -4px;
+  font-weight: 600;
+  margin: 0 0 27px;
+  color: #172b45;
+}
+
+.demo-hero-description {
+  max-width: 590px;
+  font-size: 19px;
+  line-height: 1.55;
+  color: #687384;
+  margin: 0 0 29px;
+}
+
+/* =====================================
+   BENEFITS
+===================================== */
+
+.demo-hero-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.demo-benefit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #35445a;
+}
+
+.demo-benefit-check {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #edf3fc;
+  color: #1d5ca9;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* =====================================
+   TRUST MESSAGE
+===================================== */
+
+.demo-hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 43px;
+}
+
+.demo-trust-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d5ca9;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.demo-hero-trust p {
+  font-size: 14px;
+  color: #4f5d70;
+  margin: 0;
+}
+
+/* =====================================
+   RIGHT CARD
+===================================== */
+
+.demo-hero-card {
+  width: 100%;
+  padding: 32px 30px;
+  border: 1px solid #e7e9ed;
+  border-radius: 1px;
+  background: #fff;
+  box-shadow: 0 5px 25px rgba(23, 43, 69, 0.025);
+}
+
+.demo-hero-card h2 {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+  color: #172b45;
+  margin: 0 0 7px;
+}
+
+.demo-card-subtitle {
+  font-size: 16px;
+  color: #737e8e;
+  margin: 0 0 23px;
+}
+
+/* =====================================
+   TEAM SIZE OPTIONS
+===================================== */
+
+.demo-team-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 11px;
+}
+
+.demo-team-option,
+.demo-team-help {
+  min-height: 61px;
+  border: 1px solid transparent;
+  border-radius: 1px;
+  background: #f4f5f7;
+  color: #172b45;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+  position: relative;
+}
+
+.demo-team-option:hover,
+.demo-team-help:hover {
+  background: #edf3fc;
+  border-color: #b9cce8;
+}
+
+.demo-team-option.active,
+.demo-team-help.active {
+  border: 1.5px solid #1d5ca9;
+  background: #f0f5fc;
+  color: #1d5ca9;
+}
+
+.demo-selected-check {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1d5ca9;
+  color: #fff;
+  font-size: 12px;
+}
+
+.demo-team-help {
+  grid-column: 1 / -1;
+  min-height: 59px;
+}
+
+.demo-card-footer {
+  margin: 20px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #7b8491;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+  .demo-hero {
+    padding: 75px 5%;
+  }
+
+  .demo-hero-container {
+    gap: 40px;
+    grid-template-columns: 1fr 0.9fr;
+  }
+
+  .demo-hero-content h1 {
+    font-size: 55px;
+    letter-spacing: -2.5px;
+  }
+
+  .demo-hero-description {
+    font-size: 17px;
+  }
+
+  .demo-hero-card {
+    padding: 26px 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .demo-hero {
+    padding: 65px 6% 55px;
+  }
+
+  .demo-hero-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .demo-hero-content {
+    max-width: 100%;
+  }
+
+  .demo-hero-content h1 {
+    font-size: clamp(43px, 9vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .demo-hero-description {
+    font-size: 16px;
+  }
+
+  .demo-hero-card {
+    max-width: 550px;
+  }
+}
+
+@media (max-width: 480px) {
+  .demo-hero {
+    padding: 50px 5% 45px;
+  }
+
+  .demo-hero-content h1 {
+    font-size: 43px;
+    letter-spacing: -1.8px;
+  }
+
+  .demo-hero-card {
+    padding: 24px 17px;
+    border-radius: 15px;
+  }
+
+  .demo-hero-card h2 {
+    font-size: 20px;
+  }
+
+  .demo-team-options {
+    gap: 8px;
+  }
+
+  .demo-team-option {
+    min-height: 55px;
+    font-size: 12px;
+  }
+
+  .demo-team-help {
+    min-height: 55px;
+  }
+}
+
+
+/* =====================================
+   CONTACT FORM VIEW
+===================================== */
+
+.demo-form-view {
+  width: 100%;
+  animation: demoFormFade 0.35s ease;
+}
+
+@keyframes demoFormFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.demo-form-heading {
+  margin-bottom: 25px;
+}
+
+.demo-form-heading h2 {
+  font-size: 23px;
+  font-weight: 600;
+  color: #172b45;
+  margin: 0 0 9px;
+}
+
+.demo-form-heading p {
+  font-size: 14px;
+  color: #737e8e;
+  margin: 0;
+}
+
+.demo-form-heading strong {
+  color: #1d5ca9;
+  font-weight: 600;
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.demo-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.demo-form-group label {
+  font-size: 14px;
+  color: #26364b;
+  font-weight: 500;
+}
+
+.demo-form-group input,
+.demo-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dedfe3;
+  border-radius: 1px;
+  background: #fff;
+  color: #172b45;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.demo-form-group input {
+  height: 43px;
+}
+
+.demo-form-group textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.demo-form-group input:focus,
+.demo-form-group textarea:focus {
+  border-color: #1d5ca9;
+}
+
+.demo-form-group input::placeholder,
+.demo-form-group textarea::placeholder {
+  color: #a0a5ad;
+}
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.demo-form-submit {
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 1px;
+  background: #1d5ca9;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.demo-form-submit:hover {
+  background: #17477f;
+}
+
+
+/* 
+   BACK BUTTON
+*/
+
+.demo-back-button {
+  margin-top: 18px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #1d5ca9;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.demo-back-button:hover {
+  text-decoration: underline;
+}
+
+/* =====================================
+   SUCCESS MESSAGE
+===================================== */
+
+.demo-form-success {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.demo-success-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #eaf3ff;
+  color: #1d5ca9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.demo-form-success h2 {
+  font-size: 25px;
+  color: #172b45;
+  margin-bottom: 8px;
+}
+
+.demo-form-success p {
+  font-size: 14px;
+  color: #737e8e;
+}
+
