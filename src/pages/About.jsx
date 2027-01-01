@@ -2,7 +2,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "./About.css";
-import Footer from "../components/Footer";
+
 
 function About() {
   const values = [
@@ -166,7 +166,7 @@ function About() {
           Book a Demo ↗
         </Link>
       </section>
-      <Footer />   
+         
 
     </main>
   );
