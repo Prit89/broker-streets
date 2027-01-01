@@ -1,8 +1,4 @@
 
-/* =================================
-   BROKER STREETS - CUSTOM SOLUTIONS
-================================= */
-
 .custom-page {
   --custom-blue: #1d5ca9;
   --custom-dark: #17243b;
@@ -44,7 +40,7 @@
   z-index: 2;
   animation: customRise 0.8s ease both;
 }
- HEAD:src/pages/CustomSolutions.css
+
 .custom-label,
 .custom-section-heading span,
 .custom-final span {
@@ -54,85 +50,6 @@
   letter-spacing: 2px;
 }
 
-.custom-hero h1 {
-  max-width: 650px;
-  margin: 22px 0;
-  font-size: clamp(40px, 5vw, 62px);
-  line-height: 1.1;
-  letter-spacing: -2px;
-}
-
-.custom-hero h1 span {
-  display: block;
-  color: #3978df;
-}
-
-.custom-hero p {
-  max-width: 520px;
-  color: #718096;
-  line-height: 1.8;
-}
-
-.custom-btn,
-.satisfaction-btn {
-  display: inline-block;
-  margin-top: 22px;
-  padding: 15px 24px;
-  border-radius: 1px;
-  color: white;
-  background: #2868d7;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-.custom-btn:hover,
-.satisfaction-btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 25px #2868d744;
-}
-
-.custom-showcase {
-  min-height: 390px;
-  display: grid;
-  place-items: center;
-  position: relative;
-  animation: customRise 1s ease both;
-}
-
-.showcase-circle {
-  position: absolute;
-  width: 300px;
-  height: 300px;
-  border: 1px solid #a8c6f5;
-  border-radius: 50%;
-  animation: customRotate 18s linear infinite;
-}
-
-.circle-two {
-  width: 370px;
-  height: 370px;
-  border-style: dashed;
-  animation-direction: reverse;
-}
-
-.showcase-main-card {
-  position: relative;
-  z-index: 2;
-  width: 270px;
-  padding: 30px 22px;
-  border: 1px solid #e4ebf5;
-  border-radius: 22px;
-  background: white;
-  text-align: center;
-  box-shadow: 0 25px 70px #244c8420;
-  animation: customFloat 4s ease-in-out infinite;
-}
-
-.showcase-main-card > span {
-  color: #3978df;
-  font-size: 10px;
-  font-weight: 800; 
-}
 .custom-eyebrow {
   display: flex;
   align-items: center;
@@ -225,7 +142,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 45px;
-  color: #718096;
+  color: var(--custom-muted);
   font-size: 12px;
 }
 
@@ -313,7 +230,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  color: #718096;
+  color: var(--custom-muted);
   font-size: 8px;
   letter-spacing: 0.8px;
 }
@@ -561,7 +478,7 @@
 
 .custom-process {
   padding: 100px 9%;
-  background: #f4f7fc;
+  background: var(--custom-light);
 }
 
 .process-heading {
@@ -774,13 +691,7 @@
   line-height: 1.12;
   letter-spacing: -1.8px;
 }
-HEAD:src/pages/CustomSolutions.css
-.custom-final a {
-  display: inline-block;
-  padding: 14px 24px;
-  border-radius: 1px;
-  color: #172d50;
-}
+
 .custom-final h2 span {
   display: block;
   color: #a9c9f5;
@@ -799,7 +710,6 @@ HEAD:src/pages/CustomSolutions.css
   margin-top: 25px;
   padding: 16px 24px;
   border-radius: 7px;
-
   background: white;
   color: #17375f;
   text-decoration: none;
@@ -844,6 +754,7 @@ HEAD:src/pages/CustomSolutions.css
     opacity: 0;
     transform: translateY(25px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -854,6 +765,7 @@ HEAD:src/pages/CustomSolutions.css
   0%, 100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-10px);
   }
@@ -1004,6 +916,8 @@ HEAD:src/pages/CustomSolutions.css
     font-size: 36px;
   }
 }
+
+/* SMALL MOBILE */
 
 @media (max-width: 420px) {
   .custom-hero-actions {
