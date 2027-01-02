@@ -1,0 +1,66 @@
+
+.industries-intro {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 80px;
+  padding: 115px 10%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.industries-intro::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -180px;
+  top: -150px;
+  border: 1px solid rgba(29, 92, 169, 0.1);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.industries-intro-left,
+.industries-intro-right {
+  position: relative;
+  z-index: 1;
+}
+
+.industries-intro h2 {
+  margin: 18px 0 0;
+  color: #172b43;
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  font-weight: 600;
+}
+
+.industries-intro h2 span {
+  color: #1d5ca9;
+}
+
+.industries-intro-right {
+  align-self: center;
+}
+
+.industries-intro-right p {
+  margin: 0 0 18px;
+  color: #66778b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+@media (max-width: 900px) {
+  .industries-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 85px 7%;
+  }
+}
+
+@media (max-width: 480px) {
+  .industries-intro h2 {
+    font-size: 34px;
+  }
+}

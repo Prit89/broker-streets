@@ -1,0 +1,233 @@
+
+.industries-list-section {
+  position: relative;
+  padding: 105px 9%;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(29, 92, 169, 0.07), transparent 25%),
+    radial-gradient(circle at 5% 90%, rgba(29, 92, 169, 0.06), transparent 25%),
+    #f5f8fc;
+}
+
+.industries-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.industries-section-heading h2 {
+  margin: 18px 0 0;
+  color: #172b43;
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  font-weight: 600;
+}
+
+.industries-section-heading h2 span {
+  color: #1d5ca9;
+}
+
+.industries-section-heading > p {
+  max-width: 390px;
+  margin: 0 0 5px;
+  color: #6b7b8e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.industry-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 390px;
+  padding: 29px 25px 22px;
+  overflow: hidden;
+  border: 1px solid #e5ebf2;
+  border-radius: 1px;
+  background: #fff;
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+  transition-delay: calc(var(--card-index, 0) * 50ms);
+}
+
+.industry-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #1d5ca9;
+  transition: width 0.4s ease;
+}
+
+.industry-card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -70px;
+  top: -70px;
+  border: 1px solid rgba(29, 92, 169, 0.08);
+  transform: rotate(45deg);
+  transition: transform 0.5s ease;
+}
+
+.industry-card:hover {
+  transform: translateY(-9px);
+  border-color: #b8d1ec;
+  box-shadow: 0 20px 45px rgba(22, 65, 110, 0.1);
+}
+
+.industry-card:hover::before {
+  width: 100%;
+}
+
+.industry-card:hover::after {
+  transform: rotate(90deg) scale(1.3);
+}
+
+.industry-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.industry-number {
+  color: #9aaabc;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.industry-icon {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 1px;
+  background: #edf4fc;
+  color: #1d5ca9;
+  font-size: 25px;
+  transition: 0.35s ease;
+}
+
+.industry-card:hover .industry-icon {
+  color: #fff;
+  background: #1d5ca9;
+  transform: rotate(45deg);
+}
+
+.industry-tag {
+  margin-bottom: 12px;
+  color: #1d5ca9;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.industry-card h3 {
+  margin: 0 0 13px;
+  color: #18334f;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.industry-card > p {
+  margin: 0;
+  color: #718094;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.industry-card-divider {
+  height: 1px;
+  margin: 22px 0 18px;
+  background: #e9eef4;
+}
+
+.industry-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  margin: 0 0 25px;
+  list-style: none;
+}
+
+.industry-card li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4c6077;
+  font-size: 12px;
+}
+
+.industry-card li span {
+  color: #1d5ca9;
+  font-weight: 700;
+}
+
+.industry-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #edf0f4;
+  color: #96a4b4;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.industry-card-arrow {
+  color: #1d5ca9;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.industry-card:hover .industry-card-arrow {
+  transform: translate(4px, -4px);
+}
+
+@media (max-width: 1000px) {
+  .industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .industries-list-section {
+    padding: 75px 7%;
+  }
+
+  .industries-section-heading {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .industries-section-heading > p {
+    margin-top: 20px;
+  }
+
+  .industries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industry-card {
+    min-height: auto;
+  }
+}
