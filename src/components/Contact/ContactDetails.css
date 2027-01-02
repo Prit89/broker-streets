@@ -1,0 +1,59 @@
+/* Contact Section Heading */
+
+.bs-contact-details {
+  position: relative;
+  padding: 45px 0;
+  background: #fdfdfd;
+}
+
+.bs-contact-section-heading {
+  max-width: 700px;
+  margin-bottom: 58px;
+  animation: contactFadeUp 0.8s ease both;
+}
+
+.bs-contact-section-heading > span {
+  display: inline-block;
+  color: #1d5ca9;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.bs-contact-section-heading h2 {
+  color: #172b45;
+  font-size: clamp(36px, 4.5vw, 52px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -2px;
+  margin: 0 0 20px;
+}
+
+.bs-contact-section-heading p {
+  max-width: 590px;
+  color: #788698;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .bs-contact-details {
+    padding: 80px 0;
+  }
+
+  .bs-contact-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .bs-contact-section-heading h2 {
+    font-size: 37px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bs-contact-section-heading h2 {
+    font-size: 32px;
+  }
+}

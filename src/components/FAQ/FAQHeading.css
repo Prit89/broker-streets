@@ -1,0 +1,54 @@
+/* 
+   FAQ HEADING
+ */
+
+.faq-heading {
+  width: 100%;
+  text-align: center;
+  padding: 45px 20px 55px;
+  animation: faqHeadingReveal 0.65s ease both;
+}
+
+.faq-heading h1 {
+  margin: 0;
+  color: #15477f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 4vw, 46px);
+  font-weight: 400;
+  letter-spacing: -1.5px;
+  line-height: 1.2;
+}
+
+/* HEADING ANIMATION */
+
+@keyframes faqHeadingReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .faq-heading {
+    padding: 45px 20px 35px;
+  }
+
+  .faq-heading h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faq-heading h1 {
+    font-size: 30px;
+  }
+}

@@ -1,0 +1,118 @@
+/* Privacy and trust section */
+.security-privacy-section {
+  padding: 85px 9%;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 70px;
+  overflow: hidden;
+  background: #f3f7fc;
+}
+
+.security-privacy-visual {
+  position: relative;
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+}
+
+.privacy-circle {
+  position: absolute;
+  border: 1px solid rgba(29,92,169,.25);
+  border-radius: 50%;
+}
+
+.privacy-circle-one {
+  width: 250px;
+  height: 250px;
+  animation: securityRotate 18s linear infinite;
+}
+
+.privacy-circle-two {
+  width: 320px;
+  height: 320px;
+  border-style: dashed;
+  animation: securityRotate 24s linear infinite reverse;
+}
+
+.privacy-center-icon {
+  width: 125px;
+  height: 125px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(29,92,169,.08);
+  border-radius: 1px;
+  background: #fdfdfd;
+  box-shadow: 0 20px 55px rgba(29,92,169,.12);
+  font-size: 58px;
+  animation: securityFloat 4s ease-in-out infinite;
+}
+
+.privacy-mini-card {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  bottom: 30px;
+  padding: 15px;
+  border: 1px solid #e4ebf3;
+  border-radius: 1px;
+  background: #fdfdfd;
+  box-shadow: 0 10px 30px rgba(27,55,96,.1);
+  color: #53647c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.privacy-mini-card span { margin-right: 8px; color: #20a779; }
+
+.security-privacy-content h2 {
+  margin: 18px 0;
+  color: #17243b;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.security-privacy-content h2 span { display: block; color: #1d5ca9; }
+.security-privacy-content > p { color: #68778b; font-size: 14px; line-height: 1.9; }
+
+.security-privacy-points {
+  display: grid;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.security-privacy-points div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #42546e;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.security-privacy-points div span {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5f5ed;
+  color: #20966b;
+}
+
+@media (max-width: 1000px) {
+  .security-privacy-section { padding-left: 6%; padding-right: 6%; gap: 35px; }
+}
+
+@media (max-width: 750px) {
+  .security-privacy-section { grid-template-columns: 1fr; padding: 65px 6%; }
+  .security-privacy-visual { min-height: 320px; }
+}
+
+@media (max-width: 480px) {
+  .privacy-circle-one { width: 220px; height: 220px; }
+  .privacy-circle-two { width: 280px; height: 280px; }
+}

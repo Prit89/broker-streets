@@ -1,0 +1,92 @@
+/* Security process section */
+.security-process-section {
+  position: relative;
+  padding: 100px 9%;
+  overflow: hidden;
+  background: #fdfdfd;
+}
+
+.security-process-section::before {
+  content: "";
+  position: absolute;
+  left: -130px;
+  bottom: -190px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(29,92,169,.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(29,92,169,.025), 0 0 0 70px rgba(29,92,169,.02);
+}
+
+.security-process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.security-process-card {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border: 1px solid #e4ebf3;
+  border-radius: 1px;
+  background: #fdfdfd;
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+  animation: securityFadeUp .7s ease both;
+  animation-delay: calc(var(--step-index) * 130ms);
+}
+
+.security-process-card:hover {
+  transform: translateY(-7px);
+  border-color: #1d5ca9;
+  box-shadow: 0 18px 40px rgba(29,92,169,.1);
+}
+
+.security-process-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.security-process-top > span { color: #1d5ca9; font-size: 13px; font-weight: 800; }
+
+.security-process-top > div {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 1px;
+  background: #edf4fc;
+  font-size: 23px;
+  transition: transform .3s ease;
+}
+
+.security-process-card:hover .security-process-top > div { transform: translateY(-5px) rotate(-8deg); }
+.security-process-card h3 { margin: 0 0 12px; color: #17243b; font-size: 18px; }
+.security-process-card p { color: #68778b; font-size: 13px; line-height: 1.8; }
+
+.security-process-bottom {
+  height: 2px;
+  margin-top: 25px;
+  background: #edf4fc;
+}
+
+.security-process-bottom span {
+  display: block;
+  width: 25%;
+  height: 100%;
+  background: #1d5ca9;
+  transition: width .4s ease;
+}
+
+.security-process-card:hover .security-process-bottom span { width: 100%; }
+
+@media (max-width: 1000px) {
+  .security-process-section { padding-left: 6%; padding-right: 6%; }
+}
+
+@media (max-width: 750px) {
+  .security-process-section { padding: 70px 6%; }
+  .security-process-grid { grid-template-columns: 1fr; }
+}

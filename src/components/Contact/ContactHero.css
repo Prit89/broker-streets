@@ -1,0 +1,286 @@
+/* Hero Section */
+
+.bs-contact-hero {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  padding: 45px 0;
+  background:
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(29, 92, 169, 0.10),
+      transparent 28%
+    ),
+    linear-gradient(120deg, #f4f7fb 0%, #edf3fa 100%);
+}
+
+.bs-contact-hero::before,
+.bs-contact-hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(29, 92, 169, 0.10);
+  border-radius: 50%;
+  animation: contactFadeIn 1.2s ease both;
+}
+
+.bs-contact-hero::before {
+  width: 450px;
+  height: 450px;
+  right: -130px;
+  top: -190px;
+}
+
+.bs-contact-hero::after {
+  width: 330px;
+  height: 330px;
+  right: -70px;
+  top: -130px;
+}
+
+.bs-contact-hero .bs-contact-container {
+  position: relative;
+  z-index: 2;
+}
+
+.bs-contact-hero-label {
+  display: inline-block;
+  color: #1d5ca9;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+  animation: contactFadeUp 0.7s ease both;
+}
+
+.bs-contact-hero h1 {
+  max-width: 800px;
+  font-size: clamp(52px, 6.5vw, 82px);
+  line-height: 1.04;
+  letter-spacing: -4px;
+  font-weight: 500;
+  margin: 0 0 28px;
+  animation: contactFadeUp 0.8s ease 0.1s both;
+}
+
+.bs-contact-hero h1 span {
+  color: #1d5ca9;
+}
+
+.bs-contact-hero > .bs-contact-container > p {
+  max-width: 590px;
+  color: #68788c;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+  animation: contactFadeUp 0.8s ease 0.2s both;
+}
+
+.bs-contact-hero-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  animation: contactFadeUp 0.8s ease 0.3s both;
+}
+
+/* Primary Button */
+
+.bs-contact-btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  min-height: 53px;
+  padding: 0 25px;
+  background: #1d5ca9;
+  color: #ffffff;
+  border: 1px solid #1d5ca9;
+  border-radius: 1px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.bs-contact-btn::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  transform: skewX(-20deg);
+}
+
+.bs-contact-btn:hover::before {
+  animation: contactButtonShimmer 0.8s ease;
+}
+
+@keyframes contactButtonShimmer {
+  from {
+    left: -120%;
+  }
+
+  to {
+    left: 150%;
+  }
+}
+
+.bs-contact-btn:hover {
+  background: #16477f;
+  border-color: #16477f;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.bs-contact-btn span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.bs-contact-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* Hero Decoration */
+
+.bs-contact-hero-decoration {
+  position: absolute;
+  right: 9%;
+  bottom: 95px;
+  width: 310px;
+  height: 200px;
+  z-index: 2;
+  pointer-events: none;
+  animation: contactFadeUp 1s ease 0.4s both;
+}
+
+.bs-contact-decoration-card {
+  position: absolute;
+  top: 15px;
+  right: 0;
+  width: 295px;
+  min-height: 110px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #dfe7f0;
+  border-radius: 1px;
+  box-shadow: 0 20px 55px rgba(23, 43, 69, 0.09);
+}
+
+.bs-decoration-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #edf4fc;
+  color: #1d5ca9;
+  font-size: 30px;
+}
+
+.bs-contact-decoration-card strong {
+  display: block;
+  color: #172b45;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.bs-contact-decoration-card p {
+  color: #8491a3;
+  font-size: 12px;
+  margin: 0;
+}
+
+.bs-decoration-line {
+  position: absolute;
+  right: 50px;
+  bottom: -35px;
+  width: 1px;
+  height: 65px;
+  background: #1d5ca9;
+  opacity: 0.5;
+}
+
+.bs-decoration-circle {
+  position: absolute;
+  right: 42px;
+  bottom: -48px;
+  width: 17px;
+  height: 17px;
+  border: 1px solid #1d5ca9;
+  border-radius: 50%;
+  background: #edf3fa;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .bs-contact-hero-decoration {
+    right: 3%;
+    transform: scale(0.85);
+    transform-origin: right bottom;
+  }
+
+  .bs-contact-hero h1 {
+    max-width: 650px;
+    font-size: 65px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .bs-contact-hero {
+    min-height: auto;
+    padding: 90px 0;
+  }
+
+  .bs-contact-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .bs-contact-hero > .bs-contact-container > p {
+    font-size: 14px;
+  }
+
+  .bs-contact-hero-decoration {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .bs-contact-hero {
+    padding: 75px 0;
+  }
+
+  .bs-contact-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .bs-contact-hero > .bs-contact-container > p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .bs-contact-btn {
+    width: 100%;
+  }
+}

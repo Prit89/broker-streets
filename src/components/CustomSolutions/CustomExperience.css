@@ -1,0 +1,256 @@
+
+.custom-experience {
+  position: relative;
+  width: 100%;
+  padding: 110px 7%;
+  background: #f5f7fa;
+  overflow: hidden;
+}
+
+.custom-experience-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.custom-experience-heading {
+  max-width: 720px;
+  margin-bottom: 65px;
+  animation: experienceFadeUp 0.8s ease both;
+}
+
+.custom-experience-eyebrow {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #1d5ca9;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.custom-experience-heading h2 {
+  margin: 0 0 22px;
+  color: #172334;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.custom-experience-heading h2 span {
+  color: #1d5ca9;
+}
+
+.custom-experience-heading p {
+  max-width: 620px;
+  margin: 0;
+  color: #687586;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.custom-experience-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.custom-experience-intro {
+  position: relative;
+  min-height: 390px;
+  padding: 45px;
+  background: #1d5ca9;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 1px;
+  overflow: hidden;
+  animation: experienceFadeUp 0.8s ease 0.15s both;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.custom-experience-intro:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(29, 92, 169, 0.2);
+}
+
+.custom-experience-small-label {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.custom-experience-intro h3 {
+  position: relative;
+  z-index: 1;
+  margin: 45px 0 20px;
+  font-size: clamp(35px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.custom-experience-intro p {
+  position: relative;
+  z-index: 1;
+  max-width: 320px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.custom-experience-decoration {
+  position: absolute;
+  right: -35px;
+  bottom: -45px;
+  display: flex;
+  gap: 12px;
+  transform: rotate(-35deg);
+  opacity: 0.2;
+}
+
+.custom-experience-decoration span {
+  width: 65px;
+  height: 210px;
+  border: 1px solid #ffffff;
+}
+
+.custom-experience-points {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  animation: experienceFadeUp 0.8s ease 0.3s both;
+}
+
+.custom-experience-point {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  flex: 1;
+  padding: 28px 25px;
+  background: #ffffff;
+  border: 1px solid #e3e9f0;
+  border-radius: 1px;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.custom-experience-point:hover {
+  transform: translateX(7px);
+  border-color: #1d5ca9;
+  box-shadow: 0 12px 30px rgba(29, 92, 169, 0.08);
+}
+
+.custom-experience-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 43px;
+  height: 43px;
+  color: #1d5ca9;
+  background: #edf4fc;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.custom-experience-point-text {
+  flex: 1;
+}
+
+.custom-experience-point-text h4 {
+  margin: 2px 0 9px;
+  color: #172334;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.custom-experience-point-text p {
+  margin: 0;
+  color: #758193;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.custom-experience-arrow {
+  color: #1d5ca9;
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.custom-experience-point:hover .custom-experience-arrow {
+  transform: translate(4px, -4px);
+}
+
+@keyframes experienceFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .custom-experience {
+    padding: 85px 5%;
+  }
+
+  .custom-experience-content {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-experience-intro {
+    min-height: 330px;
+  }
+}
+
+@media (max-width: 600px) {
+  .custom-experience {
+    padding: 65px 5%;
+  }
+
+  .custom-experience-heading {
+    margin-bottom: 40px;
+  }
+
+  .custom-experience-heading h2 {
+    letter-spacing: -1px;
+  }
+
+  .custom-experience-intro {
+    min-height: 300px;
+    padding: 30px;
+  }
+
+  .custom-experience-intro h3 {
+    margin-top: 35px;
+  }
+
+  .custom-experience-point {
+    gap: 14px;
+    padding: 22px 16px;
+  }
+
+  .custom-experience-number {
+    min-width: 36px;
+    height: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .custom-experience *,
+  .custom-experience *::before,
+  .custom-experience *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

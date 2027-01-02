@@ -1,0 +1,311 @@
+
+.bs-how-workflow {
+  position: relative;
+  padding: 85px 0;
+  background: #ffffff;
+}
+
+.bs-how-workflow::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: -220px;
+  top: 25%;
+  background: rgba(29, 92, 169, 0.045);
+  border-radius: 50%;
+  filter: blur(15px);
+}
+
+.bs-how-section-heading {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.bs-how-section-heading h2 {
+  color: #172b45;
+  font-size: clamp(31px, 4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1.6px;
+  margin: 0 0 15px;
+}
+
+.bs-how-section-heading > p {
+  color: #718092;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.bs-how-steps {
+  display: flex;
+  flex-direction: column;
+}
+
+.bs-how-step {
+  display: grid;
+  grid-template-columns: 65px 1fr 0.8fr;
+  gap: 30px;
+  align-items: start;
+  padding: 45px 0;
+  border-top: 1px solid #e8edf2;
+}
+
+.bs-how-step:last-child {
+  border-bottom: 1px solid #e8edf2;
+}
+
+.bs-how-step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  color: #1d5ca9;
+  background: #edf4fc;
+  border: 1px solid #dce9f7;
+  border-radius: 1px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.bs-how-step:hover .bs-how-step-number {
+  color: #ffffff;
+  background: #1d5ca9;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(29, 92, 169, 0.18);
+}
+
+.bs-how-step-tag {
+  color: #1d5ca9;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.bs-how-step-content h3 {
+  color: #172b45;
+  font-size: 25px;
+  letter-spacing: -0.7px;
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.bs-how-step-content > p {
+  max-width: 520px;
+  color: #718092;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.bs-how-step-content ul {
+  padding: 0;
+  margin: 22px 0;
+  list-style: none;
+}
+
+.bs-how-step-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #48586a;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 9px;
+}
+
+.bs-how-step-content li span {
+  color: #1d5ca9;
+  font-weight: 700;
+}
+
+.bs-how-step-modules {
+  padding-top: 18px;
+  border-top: 1px solid #edf0f4;
+}
+
+.bs-how-step-modules > span {
+  display: block;
+  color: #929dab;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+}
+
+.bs-how-step-modules > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bs-how-module-chip {
+  padding: 7px 11px;
+  border: 1px solid #dce7f3;
+  border-radius: 1px;
+  color: #1d5ca9;
+  background: #f7faff;
+  font-size: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.bs-how-module-chip:hover {
+  background: #1d5ca9;
+  color: #ffffff;
+  border-color: #1d5ca9;
+}
+
+.bs-how-step-visual {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 10px;
+}
+
+.bs-how-visual-card {
+  width: 100%;
+  max-width: 310px;
+  min-height: 220px;
+  padding: 22px;
+  background: linear-gradient(145deg, #f5f8fc, #edf3fa);
+  border: 1px solid #e5ebf2;
+  border-radius: 1px;
+  transition: 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.bs-how-visual-card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -55px;
+  bottom: -60px;
+  border: 1px solid rgba(29, 92, 169, 0.12);
+  border-radius: 50%;
+  transition: 0.4s ease;
+}
+
+.bs-how-step:hover .bs-how-visual-card {
+  transform: translateY(-5px);
+  border-color: #b9cde4;
+  box-shadow: 0 18px 35px rgba(25, 55, 90, 0.09);
+}
+
+.bs-how-step:hover .bs-how-visual-card::after {
+  transform: scale(1.5);
+}
+
+.bs-how-visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8795a5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.bs-how-visual-number {
+  color: #1d5ca9;
+}
+
+.bs-how-visual-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  margin: 23px 0 15px;
+  background: #e4eefb;
+  border-radius: 1px;
+  color: #1d5ca9;
+  font-size: 29px;
+  transition: transform 0.35s ease;
+}
+
+.bs-how-step:hover .bs-how-visual-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.bs-how-visual-card > strong {
+  display: block;
+  color: #203750;
+  font-size: 14px;
+  margin-bottom: 17px;
+}
+
+.bs-how-visual-line {
+  display: block;
+  width: 100%;
+  height: 5px;
+  margin-bottom: 8px;
+  background: #e2e9f1;
+  border-radius: 1px;
+}
+
+.bs-how-visual-line.short {
+  width: 60%;
+}
+
+.bs-how-visual-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 13px;
+  border-top: 1px solid #e0e7ef;
+  color: #8492a2;
+  font-size: 10px;
+}
+
+.bs-how-visual-bottom span:last-child {
+  color: #1d5ca9;
+  font-size: 19px;
+}
+
+@media (max-width: 1000px) {
+  .bs-how-step {
+    grid-template-columns: 55px 1fr 0.7fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bs-how-workflow {
+    padding: 70px 0;
+  }
+
+  .bs-how-step {
+    grid-template-columns: 50px 1fr;
+    gap: 18px;
+  }
+
+  .bs-how-step-visual {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .bs-how-visual-card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .bs-how-step {
+    grid-template-columns: 40px 1fr;
+    gap: 12px;
+    padding: 32px 0;
+  }
+
+  .bs-how-step-number {
+    width: 37px;
+    height: 37px;
+    font-size: 12px;
+  }
+
+  .bs-how-step-content h3 {
+    font-size: 21px;
+  }
+}

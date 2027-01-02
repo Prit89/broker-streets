@@ -1,0 +1,57 @@
+
+.bs-how-intro {
+  position: relative;
+  padding: 85px 0;
+  border-bottom: 1px solid #edf0f4;
+  background: #ffffff;
+}
+
+.bs-how-intro::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  right: -70px;
+  bottom: -100px;
+  border: 1px solid rgba(29, 92, 169, 0.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 25px rgba(29, 92, 169, 0.025);
+}
+
+.bs-how-intro-inner {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: end;
+  gap: 70px;
+}
+
+.bs-how-intro h2 {
+  max-width: 620px;
+  font-size: clamp(31px, 4vw, 43px);
+  line-height: 1.2;
+  letter-spacing: -1.6px;
+  color: #172b45;
+  margin: 0;
+}
+
+.bs-how-intro h2 span {
+  color: #1d5ca9;
+}
+
+.bs-how-intro-inner > p {
+  color: #718092;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .bs-how-intro {
+    padding: 65px 0;
+  }
+
+  .bs-how-intro-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

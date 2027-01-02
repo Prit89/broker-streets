@@ -1,0 +1,74 @@
+/* Security introduction section */
+.security-intro {
+  position: relative;
+  padding: 95px 9%;
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  align-items: center;
+  gap: 70px;
+  background: #fdfdfd;
+}
+
+.security-intro::before {
+  content: "";
+  position: absolute;
+  top: 18%;
+  right: 8%;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(29,92,169,.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.security-intro h2 {
+  max-width: 620px;
+  margin: 18px 0 0;
+  color: #17243b;
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.security-intro h2 span {
+  display: block;
+  color: #1d5ca9;
+}
+
+.security-intro-right p {
+  position: relative;
+  z-index: 1;
+  color: #68778b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.security-intro-accent {
+  width: 100%;
+  height: 3px;
+  margin-top: 25px;
+  overflow: hidden;
+  background: #edf4fc;
+}
+
+.security-intro-accent span {
+  display: block;
+  width: 38%;
+  height: 100%;
+  background: #1d5ca9;
+  transform-origin: left;
+  animation: securityAccent 3s ease-in-out infinite alternate;
+}
+
+@keyframes securityAccent {
+  from { transform: scaleX(.55); }
+  to { transform: scaleX(1); }
+}
+
+@media (max-width: 1000px) {
+  .security-intro { padding-left: 6%; padding-right: 6%; gap: 35px; }
+}
+
+@media (max-width: 750px) {
+  .security-intro { grid-template-columns: 1fr; gap: 15px; padding: 65px 6%; }
+}
